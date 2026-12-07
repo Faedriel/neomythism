@@ -23,7 +23,7 @@ Neomythism’s formal theorizing developed from 2019–2026 through artistic pra
 - [Bibliography and academic DOI records](BIBLIOGRAPHY.md)
 - [Rights and edition scope](RIGHTS.md)
 
-The collection represents **28 Substack posts, 18 website documents or editions, and one complete interview**, plus the IRB record, editorial history, and Xenomythism guide. The public edition includes 46 full-text source editions and the dissertation abstract/record. The author-hosted editions of *Neomythism as Postdigital Pedagogy* and *A Neomythist Attitude Toward Machine Consciousness* are included with permission confirmed by Rae de Lune. Alternate editions are identified separately. Eighteen essay images, eight interview artworks, and the IRB image are included, alongside the unchanged Made and Real and IRB PDFs; two third-party images remain source links. The separate local preservation archive retains every retrieved source body and asset.
+The collection represents **28 Substack posts, 18 website documents or editions, 1 complete interview, and 1 publisher journal edition**, plus the IRB record, editorial history, and Xenomythism guide. The public edition includes 47 full-text source editions and the dissertation abstract/record. The author-hosted editions of *Neomythism as Postdigital Pedagogy* and *A Neomythist Attitude Toward Machine Consciousness* are included with permission confirmed by Rae de Lune. Alternate editions are identified separately. Eighteen essay images, eight interview artworks, and the IRB image are included, alongside the unchanged journal PDFs and IRB PDF; two third-party images remain source links. The separate local preservation archive retains every retrieved source body and asset.
 
 ## Read as a website
 

@@ -109,6 +109,22 @@ references:
   thesis-type: PhD
   notes: Degree awarded 1 May 2026; repository online metadata 12 May 2026. Full-text download scheduled
     for 28 April 2028. This collection contains the abstract and record only.
+- type: article
+  title: 'Neomythism: New Myths Made with the Machine'
+  authors:
+  - family-names: de Lune
+    given-names: Rae
+    alias: Faedriel
+    orcid: https://orcid.org/0009-0004-9604-1719
+  doi: 10.1007/s42087-026-00740-w
+  year: 2027
+  url: https://link.springer.com/article/10.1007/s42087-026-00740-w
+  journal: Human Arenas
+  date-published: '2026-12-07'
+  notes: Research; first published online 2026-12-07; publisher citation year 2027
+  volume: '10'
+  issue: '1'
+  number: '2'
 - type: blog
   title: Introducing Faedriel
   authors:

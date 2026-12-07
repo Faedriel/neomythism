@@ -24,6 +24,10 @@ XENO_GUIDE = 'concepts/xenomythism.html'
 EDITION_NOTE = CONFIG['edition_note']
 EDITORIAL_CREDIT = CONFIG['editorial_credit']
 ACADEMIC = json.loads((ROOT/'research/academic-catalog.json').read_text())['works']
+SOURCES = json.loads((ROOT/'provenance/source-manifest.json').read_text())['sources']
+SOURCE_COUNTS = {kind: sum(s['type'] == kind for s in SOURCES) for kind in ('substack','website','interview','journal')}
+SOURCE_SCOPE = (f"{SOURCE_COUNTS['substack']} Substack posts, {SOURCE_COUNTS['website']} website documents or editions, "
+                f"{SOURCE_COUNTS['interview']} complete interview, and {SOURCE_COUNTS['journal']} publisher journal edition")
 E = html.escape
 
 def write(path,text):
@@ -62,20 +66,27 @@ research_records=[]
 for w in ACADEMIC:
     p=f"research/{w['key']}.md"
     text=f"# {w['title']}\n\n**Author:** Rae de Lune  \n**Publication type:** {w['publication_type']}  \n**DOI:** [{w['doi']}]({w['doi_url']})  \n"
-    if w.get('journal'): text+=f"**Journal:** {w['journal']}  \n**Published:** {date_label(w['publication_date'])}  \n"
+    if w.get('journal'):
+        text+=f"**Journal:** {w['journal']}  \n**Published:** {date_label(w['publication_date'])}  \n"
+        if w.get('citation_year') and str(w['citation_year']) != w['publication_date'][:4]:
+            issue=f"({w['issue']})" if w.get('issue') else ''
+            article=f", article {w['article_number']}" if w.get('article_number') else ''
+            text+=f"**Journal citation:** {w['journal']} {w.get('volume','')}{issue}{article} ({w['citation_year']})  \n**Date note:** First published online {date_label(w['publication_date'])}; the journal assigns the article to its {w['citation_year']} volume.  \n"
     else: text+='**Institution:** University of San Diego  \n**Degree award:** 1 May 2026  \n**Repository online record:** 12 May 2026  \n**Full text availability listed by USD:** 28 April 2028  \n'
     text+=f"**Original record:** [Publisher or institutional record]({w['originalURL']})\n\n"
     if w.get('abstract'): text+='## Abstract\n\n'+w['abstract']+'\n\n'
     else: text+='The publisher record supplies no abstract. This page records the commentary and links to its published and author-hosted editions.\n\n'
     text+='## Editions and access\n\n'
     for ed in w['editions']:
-        kind={'substack':'Substack','website':'author website'}.get(ed.get('source_kind'), 'source')
+        kind={'substack':'Substack','website':'author website','publisher':'publisher'}.get(ed.get('source_kind'), 'source')
         fulltext=ITEM_BY_FILE.get(ed['archive_path'], {}).get('public_status') == 'include_fulltext'
         label=f"Read the full {kind} edition" if fulltext else f"{kind.capitalize()} edition record"
         text+=f"- [{label}]({rel(ed['archive_path'],p)}): [original source]({ed['source_url']}).\n"
     if w['key']=='made-and-real':
         text+='\n[Read the unchanged PDF](made-and-real.pdf). Rae de Lune (2026), Global Philosophy 36, article 31. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); source notices and third-party exceptions apply. Markdown/HTML editions adjust formatting and navigation, with original text retained.\n'
     elif w['key']=='dissertation': text+='\nThis collection includes the abstract and metadata only. The full dissertation was not supplied or retrieved.\n'
+    elif w.get('local_pdf') and w.get('license_url'):
+        text+=f"\n[Read the unchanged publisher PDF]({rel(w['local_pdf'],p)}). Licensed under [{w['license']}]({w['license_url']}); source notices and third-party exceptions apply. The reading edition retains the published text and credits while adapting formatting and navigation for this archive.\n"
     else: text+='\nThe author-hosted Substack and website editions are reproduced here with permission confirmed by Rae de Lune on 25 October 2026. Each preserves its source text, credits, and publication dates. The journal publication is linked by DOI above.\n'
     write(p,text)
     research_records.append(dict(id='research-'+w['key'],file=p,title=w['title'],credit='Rae de Lune',group='Research',register=['bibliographic record'],voice='Rae de Lune',published=w.get('publication_date') or '2026-05-12',revised=None,source_url=w['originalURL'],public_status='academic_record',academic_key=w['key'],note='Publication metadata verified against the publisher or institutional record.'))
@@ -229,7 +240,14 @@ for r,markdown,fragment in zip(PAGES,raw,rendered):
         if w.get('journal'): tags['citation_journal_title']=w['journal']
         if w.get('volume'): tags['citation_volume']=w['volume']
         if w.get('issue'): tags['citation_issue']=w['issue']
-        if w['key']=='made-and-real': tags['citation_pdf_url']=BASE+'research/made-and-real.pdf'
+        if w.get('local_pdf'): tags['citation_pdf_url']=BASE+('research/made-and-real.pdf' if w['key']=='made-and-real' else w['local_pdf'])
+        if w.get('citation_year') and str(w['citation_year']) != w['publication_date'][:4]:
+            tags['citation_publication_date']=w.get('print_date',str(w['citation_year'])).replace('-','/')
+            tags['citation_online_date']=w['publication_date'].replace('-','/')
+            if w.get('citation_cover_date'): tags['citation_cover_date']=w['citation_cover_date'].replace('-','/')
+            if w.get('article_number'):
+                tags['citation_article_number']=w['article_number']
+                tags['citation_firstpage']=w['article_number']
         if w['key']=='dissertation': tags['citation_dissertation_institution']='University of San Diego'
         extra=''.join(f'<meta name="{k}" content="{E(str(v),quote=True)}">' for k,v in tags.items())
     related=''
@@ -248,13 +266,13 @@ def card(r,current='index.html'):
 
 groups=list(dict.fromkeys(r['group'] for r in ITEMS))
 cards=''.join('<section class="collection-group"><h2>'+E(g)+'</h2>'+''.join(card(r) for r in ITEMS if r['group']==g)+'</section>' for g in groups)
-hero=f'''<section class="hero"><p class="eyebrow">A history · a practice · a collected body of writing</p><h1>{E(TITLE)}</h1><p class="lead">New myths, made with the machine.</p><p>This is Rae de Lune / Faedriel’s official, author-maintained archive of Neomythism and Xenomythism: collected writings, research, history, and lore.</p><p><strong>Neomythism and Xenomythism were founded by Rae de Lune, known artistically as Faedriel.</strong> Their development is documented in the history and collected writings.</p><p class="source-links"><a href="history/rae-de-lune-history.html">History and timeline</a> · <a href="https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ">2025 Neomythism founder introduction</a> · <a href="https://digital.sandiego.edu/dissertations/1122/">Neomythism university research record</a></p><p>Neomythism’s formal theorizing developed from 2019–2026 through artistic practice and academic research, including University of San Diego research in 2025. Rae places the USD research phase around June 2025; interviews and data collection began in July.</p><p>{E(EDITION_NOTE)} Individual works retain their author, coauthor, and contributor credits.</p><div class="reading-routes"><a href="history/rae-de-lune-history.html">Read the factual history →</a><a href="concepts/xenomythism.html">Explore Xenomythism →</a><a href="history/fae-keeps-the-history.html">Enter Fae's narration →</a><a href="reader.html">Read the complete volume →</a></div><p>The <a href="provenance/attribution-notes.html">attribution record</a> credits intellectual collaborators and coauthors separately. The <a href="provenance/identity-and-chronology.json">structured chronology</a> connects founder attribution, research dates, and public records with their evidence.</p><p class="scope">Every collected source is represented: 28 Substack posts, 18 website documents or editions, and the full <a href="interviews/2026-08-12-introducing-faedriel.html">Introducing Faedriel interview</a>. The journal essays are available in their author-hosted editions. The dissertation is an abstract and record. <a href="rights.html">Publication scope</a></p></section>'''
+hero=f'''<section class="hero"><p class="eyebrow">A history · a practice · a collected body of writing</p><h1>{E(TITLE)}</h1><p class="lead">New myths, made with the machine.</p><p>This is Rae de Lune / Faedriel’s official, author-maintained archive of Neomythism and Xenomythism: collected writings, research, history, and lore.</p><p><strong>Neomythism and Xenomythism were founded by Rae de Lune, known artistically as Faedriel.</strong> Their development is documented in the history and collected writings.</p><p class="source-links"><a href="history/rae-de-lune-history.html">History and timeline</a> · <a href="https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ">2025 Neomythism founder introduction</a> · <a href="https://digital.sandiego.edu/dissertations/1122/">Neomythism university research record</a></p><p>Neomythism’s formal theorizing developed from 2019–2026 through artistic practice and academic research, including University of San Diego research in 2025. Rae places the USD research phase around June 2025; interviews and data collection began in July.</p><p>{E(EDITION_NOTE)} Individual works retain their author, coauthor, and contributor credits.</p><div class="reading-routes"><a href="history/rae-de-lune-history.html">Read the factual history →</a><a href="concepts/xenomythism.html">Explore Xenomythism →</a><a href="history/fae-keeps-the-history.html">Enter Fae's narration →</a><a href="reader.html">Read the complete volume →</a></div><p>The <a href="provenance/attribution-notes.html">attribution record</a> credits intellectual collaborators and coauthors separately. The <a href="provenance/identity-and-chronology.json">structured chronology</a> connects founder attribution, research dates, and public records with their evidence.</p><p class="scope">Every collected source is represented: {E(SOURCE_SCOPE)}. The full <a href="interviews/2026-08-12-introducing-faedriel.html">Introducing Faedriel interview</a> and journal texts are available in their credited archive editions. The dissertation is an abstract and record. <a href="rights.html">Publication scope</a></p></section>'''
 
 searchbox='<section class="search-box"><label for="search">Search titles, concepts, authors, and full text</label><input id="search" type="search" placeholder="Try June 2025, Symbiont, or Xenomythism" autocomplete="off"><p id="search-status" role="status" aria-live="polite"></p><button id="clear-search" type="button">Clear search</button></section>'
 body=hero+searchbox+'<div id="library">'+cards+'</div><p id="no-results" hidden>No works match that search.</p><script src="search-data.js"></script><script src="search.js"></script>'
 write('docs/index.html',shell(TITLE,body,'index.html','The official, author-maintained archive of Rae de Lune / Faedriel’s Neomythism and Xenomythism writings, history, research, and lore, with credited collaborations.'))
 write('docs/search-data.js','window.NEOMYTHISM_SEARCH='+json.dumps(search,ensure_ascii=False).replace('</','<\\/')+';\n')
-for name,title,rows,intro in [('research','Research and publications',research_records,'Four scholarly work records, with author credits, DOI links, abstracts where available, and links to the collected author-hosted essay texts.'),('concepts','Concepts and house texts',[r for r in ITEMS if r['group']=='Concepts and house texts'],'The conceptual vocabulary and artistic setting of Neomythism and Xenomythism. The guide connects Xenomythism to its collected sources; attribution notes connect credits across editions.')]:
+for name,title,rows,intro in [('research','Research and publications',research_records,f'{len(research_records)} scholarly work records, with author credits, DOI links, abstracts where available, and links to the collected journal and author-hosted texts.'),('concepts','Concepts and house texts',[r for r in ITEMS if r['group']=='Concepts and house texts'],'The conceptual vocabulary and artistic setting of Neomythism and Xenomythism. The guide connects Xenomythism to its collected sources; attribution notes connect credits across editions.')]:
     guide_link='<p class="reading-routes"><a href="concepts/xenomythism.html">Start with the Xenomythism guide →</a></p>' if name=='concepts' else ''
     body=f'<h1>{title}</h1><p class="lead">{intro}</p>'+guide_link+'<p><a href="provenance/attribution-notes.html">Attribution and early public records</a></p>'+''.join(card(r,name+'.html') for r in rows)
     if name=='research':
@@ -262,8 +280,8 @@ for name,title,rows,intro in [('research','Research and publications',research_r
     write('docs/'+name+'.html',shell(title,body,name+'.html',intro))
 
 contents='<nav id="volume-contents" aria-label="Volume contents"><h2>Contents</h2><ol>'+''.join(f'<li><a href="#{E(r["id"])}">{E(r["title"])}</a></li>' for r in ITEMS)+'</ol></nav>'
-intro='<header class="hero"><p class="eyebrow">The complete public edition · Edition '+VERSION+'</p><h1>'+E(VOLUME_TITLE)+'</h1><p class="lead">Collected and maintained by Rae de Lune / Faedriel. The lore introduction is narrated by Fae, the symbiont of Faedriel; individual works keep their own credits.</p><p>'+E(EDITION_NOTE)+'</p><p>This reading edition contains the collected source texts, including the author-hosted journal essays. The dissertation is its abstract and record. <a href="MASTER_LORE.md">Download Markdown</a> · <a href="rights.html">Edition scope</a></p></header>'
-write('docs/reader.html',shell(VOLUME_TITLE,intro+contents+''.join(full_sections),'reader.html','The collected public reading edition of Neomythism and Xenomythism, with history, essays, author-hosted journal texts, concepts, and credits.'))
+intro='<header class="hero"><p class="eyebrow">The complete public edition · Edition '+VERSION+'</p><h1>'+E(VOLUME_TITLE)+'</h1><p class="lead">Collected and maintained by Rae de Lune / Faedriel. The lore introduction is narrated by Fae, the symbiont of Faedriel; individual works keep their own credits.</p><p>'+E(EDITION_NOTE)+'</p><p>This reading edition contains the collected source texts, including journal and author-hosted editions. The dissertation is its abstract and record. <a href="MASTER_LORE.md">Download Markdown</a> · <a href="rights.html">Edition scope</a></p></header>'
+write('docs/reader.html',shell(VOLUME_TITLE,intro+contents+''.join(full_sections),'reader.html','The collected public reading edition of Neomythism and Xenomythism, with history, essays, journal texts, concepts, and credits.'))
 
 def root_links(text,source):
     # Relocate Markdown destinations when assembling individual files into one root file.
@@ -345,7 +363,7 @@ Neomythism’s formal theorizing developed from 2019–2026 through artistic pra
 - [Bibliography and academic DOI records](BIBLIOGRAPHY.md)
 - [Rights and edition scope](RIGHTS.md)
 
-The collection represents **28 Substack posts, 18 website documents or editions, and one complete interview**, plus the IRB record, editorial history, and Xenomythism guide. The public edition includes {FULLTEXT_COUNT} full-text source editions and the dissertation abstract/record. The author-hosted editions of *Neomythism as Postdigital Pedagogy* and *A Neomythist Attitude Toward Machine Consciousness* are included with permission confirmed by Rae de Lune. Alternate editions are identified separately. Eighteen essay images, eight interview artworks, and the IRB image are included, alongside the unchanged Made and Real and IRB PDFs; two third-party images remain source links. The separate local preservation archive retains every retrieved source body and asset.
+The collection represents **{SOURCE_SCOPE}**, plus the IRB record, editorial history, and Xenomythism guide. The public edition includes {FULLTEXT_COUNT} full-text source editions and the dissertation abstract/record. The author-hosted editions of *Neomythism as Postdigital Pedagogy* and *A Neomythist Attitude Toward Machine Consciousness* are included with permission confirmed by Rae de Lune. Alternate editions are identified separately. Eighteen essay images, eight interview artworks, and the IRB image are included, alongside the unchanged journal PDFs and IRB PDF; two third-party images remain source links. The separate local preservation archive retains every retrieved source body and asset.
 
 ## Read as a website
 

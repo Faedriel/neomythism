@@ -366,6 +366,27 @@
       "source_url_note": "Public dissertation record supplied as institutional context; direct public URL for this exact IRB PDF/image was not independently located."
     },
     {
+      "archive_path": "assets/documents/new-myths-made-with-the-machine.pdf",
+      "sha256": "d57c6cecf7179bee4c5851a8147764fb420bcb1b238dddc78890bb350bfc5af5",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf",
+      "source_works": [
+        "Neomythism: New Myths Made with the Machine"
+      ],
+      "source_captions": [],
+      "creator": "Rae de Lune",
+      "license": "CC-BY-4.0",
+      "review_status": "clear_open_license",
+      "action": "include",
+      "requires_user_evidence": false,
+      "review_date": "2026-12-07",
+      "rationale": "Unchanged publisher PDF supplied by the author. PDF page 17 and publisher HTML state CC BY 4.0; retain source notices and third-party exceptions.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+        "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf"
+      ]
+    },
+    {
       "archive_path": "assets/patreon/introducing-faedriel-01.jpg",
       "sha256": "30bf0d950f435618c74924ed50dc9ac4b39bef056e7f7ca09cc0a12d9f687d6b",
       "source_url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/166498567/d41f692e3fe144169a33fedfb5c0f1dd/eyJhIjoxLCJ3Ijo4MjB9/1.jpeg?token-hash=Eqgqvsy_OfJSD4waUQbicoH7mKLriTYsMMyzDP7hsYE%3D&token-time=1794096000",

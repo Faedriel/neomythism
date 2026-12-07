@@ -1,7 +1,7 @@
 {
   "edition": "0.8",
   "compiled_date": "2026-10-24",
-  "updated_date": "2026-11-22",
+  "updated_date": "2026-12-07",
   "sources": [
     {
       "id": 150283068,
@@ -683,6 +683,25 @@
       "public_status": "include_record_note",
       "public_file_sha256": "67d890b3d3a8ffc4be723ca0e5e77b7739d099c386ca3964c3b50dd3f8f46d78",
       "preservation_file_sha256": "67d890b3d3a8ffc4be723ca0e5e77b7739d099c386ca3964c3b50dd3f8f46d78"
+    },
+    {
+      "id": "new-myths-made-with-the-machine",
+      "slug": "new-myths-made-with-the-machine",
+      "title": "Neomythism: New Myths Made with the Machine",
+      "type": "journal",
+      "doi": "10.1007/s42087-026-00740-w",
+      "archive_path": "academic/new-myths-made-with-the-machine.md",
+      "publication_date": "2026-12-07",
+      "original_publication_date": "2026-12-07",
+      "canonical_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "text_credit": "Rae de Lune",
+      "authors": "Rae de Lune",
+      "completeness": "Complete published article text; 13 main sections, abstract, 49 references, funding, author information, declarations and rights notice.",
+      "version_note": "Article HTML converted to Markdown with article text, headings, emphasis, citations, references, author information, funding and declarations retained. Publisher navigation, promotional content and reference-search controls omitted. Bibliographic links resolved; reference anchors made unique. The supplied publisher PDF is unchanged.",
+      "public_status": "include_fulltext",
+      "public_file_sha256": "e2adbd8b8bacd90acb1d4bf3c0949e67be000a180d5a63c83669cac3a53f5729",
+      "preservation_file_sha256": "e2adbd8b8bacd90acb1d4bf3c0949e67be000a180d5a63c83669cac3a53f5729"
     }
   ]
 }

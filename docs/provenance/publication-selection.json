@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-10-25",
+  "review_date": "2026-12-07",
   "scope": "Publication selection for the reviewed public GitHub edition, preserving all originals in the local archive.",
   "decision_basis": "Author direction and item-specific permission confirmations, with source notices and edition labels retained.",
   "default_text_action": "include author-directed essays and website works with original credits and source notices, except explicit item overrides below",
@@ -631,6 +631,24 @@
       "requires_user_evidence": false
     },
     {
+      "id": "new-myths-made-with-the-machine",
+      "key": "new-myths-made-with-the-machine",
+      "title": "Neomythism: New Myths Made with the Machine",
+      "archive_path": "academic/new-myths-made-with-the-machine.md",
+      "source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "action": "include_fulltext",
+      "review_status": "clear_open_license",
+      "license": "CC-BY-4.0",
+      "rationale": "Publisher HTML and supplied version-of-record PDF expressly permit sharing and adaptation under CC BY 4.0. Retain the published text, author/source credit, license, declarations, references and formatting-change notice.",
+      "requires_user_evidence": false,
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "doi_url": "https://doi.org/10.1007/s42087-026-00740-w",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+        "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf"
+      ]
+    },
+    {
       "id": "introducing-faedriel",
       "key": "introducing-faedriel",
       "title": "Introducing Faedriel",
@@ -1053,6 +1071,27 @@
       "source_url_note": "Public dissertation record supplied as institutional context; direct public URL for this exact IRB PDF/image was not independently located."
     },
     {
+      "archive_path": "assets/documents/new-myths-made-with-the-machine.pdf",
+      "sha256": "d57c6cecf7179bee4c5851a8147764fb420bcb1b238dddc78890bb350bfc5af5",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf",
+      "source_works": [
+        "Neomythism: New Myths Made with the Machine"
+      ],
+      "source_captions": [],
+      "creator": "Rae de Lune",
+      "license": "CC-BY-4.0",
+      "review_status": "clear_open_license",
+      "action": "include",
+      "requires_user_evidence": false,
+      "review_date": "2026-12-07",
+      "rationale": "Unchanged publisher PDF supplied by the author. PDF page 17 and publisher HTML state CC BY 4.0; retain source notices and third-party exceptions.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+        "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf"
+      ]
+    },
+    {
       "archive_path": "assets/patreon/introducing-faedriel-01.jpg",
       "sha256": "30bf0d950f435618c74924ed50dc9ac4b39bef056e7f7ca09cc0a12d9f687d6b",
       "source_url": "https://c10.patreonusercontent.com/4/patreon-media/p/post/166498567/d41f692e3fe144169a33fedfb5c0f1dd/eyJhIjoxLCJ3Ijo4MjB9/1.jpeg?token-hash=Eqgqvsy_OfJSD4waUQbicoH7mKLriTYsMMyzDP7hsYE%3D&token-time=1794096000",
@@ -1210,13 +1249,13 @@
     "Do not label unknown journal text versions as accepted manuscripts."
   ],
   "counts": {
-    "source_records": 48,
-    "fulltext": 46,
+    "source_records": 49,
+    "fulltext": 47,
     "abstract_record": 1,
     "irb_record_note": 1,
     "source_link_records": 0,
-    "assets_reviewed": 31,
-    "assets_include": 29,
+    "assets_reviewed": 32,
+    "assets_include": 30,
     "assets_link_only": 2
   }
 }

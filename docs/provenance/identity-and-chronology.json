@@ -155,6 +155,18 @@
       ],
       "basis": "Published coauthored work",
       "source_url": "https://faedriel.substack.com/p/semiotics-with-teeth"
+    },
+    {
+      "date": "2026-12-07",
+      "precision": "day",
+      "event": "Neomythism: New Myths Made with the Machine published online in Human Arenas",
+      "author": "Rae de Lune",
+      "basis": "Publisher version-of-record date and Crossref metadata",
+      "citation_year": 2027,
+      "volume": "10",
+      "issue": "1",
+      "article_number": "2",
+      "source_url": "https://doi.org/10.1007/s42087-026-00740-w"
     }
   ],
   "collaboration": {

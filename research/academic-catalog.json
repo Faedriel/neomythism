@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-10-24",
+  "verified_on": "2026-12-07",
   "identity": {
     "name": "Rae de Lune",
     "artist_name": "Faedriel",
@@ -341,6 +341,86 @@
       "record_scope": "bibliographic work record; edition-specific permissions handled separately",
       "citation_date": "2026",
       "date_note": "Degree award and repository online dates are distinct. Do not substitute either for a 2025 origin date."
+    },
+    {
+      "key": "new-myths-made-with-the-machine",
+      "source_id": "new-myths-made-with-the-machine",
+      "substack_slug": null,
+      "title": "Neomythism: New Myths Made with the Machine",
+      "doi": "10.1007/s42087-026-00740-w",
+      "journal": "Human Arenas",
+      "publisher": "Springer International Publishing",
+      "type": "article-journal",
+      "publication_type": "Research",
+      "publication_date": "2026-12-07",
+      "received_date": "2026-05-31",
+      "revised_date": "2026-09-21",
+      "accepted_date": "2026-09-25",
+      "volume": "10",
+      "issue": "1",
+      "article_number": "2",
+      "page_range": null,
+      "online_pdf_pages": "1–19",
+      "open_access": true,
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "publisher_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "originalURL": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "doi_url": "https://doi.org/10.1007/s42087-026-00740-w",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42087-026-00740-w.pdf",
+      "local_pdf": "assets/documents/new-myths-made-with-the-machine.pdf",
+      "keywords": [
+        "Neomythism",
+        "Cultural psychology",
+        "Liminality",
+        "Meaning-making",
+        "Generative AI",
+        "Attention"
+      ],
+      "authors": [
+        {
+          "name": "Rae de Lune",
+          "given": "Rae",
+          "family": "de Lune",
+          "orcid": "https://orcid.org/0009-0004-9604-1719",
+          "artist_name": "Faedriel"
+        }
+      ],
+      "abstract": "The world we act in is already storied. Which desires read as legitimate, which futures appear possible, which selves one may become, are settled less by argument than by the myths a culture keeps in circulation, and the making and remaking of those forms is the old human activity we call myth. This paper gives a cultural-psychological account of a practice that works that mythic layer deliberately with generative image and language models (the machine, for short), which I call neomythism. Neomythism is making new myths with the machine: a person enters a sustained relation with a generative system, and what accumulates in the exchange, images, figures, beings, whole worlds, is something she thinks with and lives inside, and it changes her and, as its figures circulate, the world she shares. I read the practice as a liminal arena and describe the spiral through which intention-exceeding returns remake the practitioner. It becomes a discipline for those whom inherited myths have failed. I ask how a myth a person helped to make can carry authority in her life, what knowledge the practice makes, and what it does to attention. For a psychology rooted in story, the figures a self is built from are no longer rationed, the machine is a new kind of other that answers back, and the community that held meaning-making must be put back by hand. The enchantment is real and rests on the political economy of the machines, and I set out the limits of my evidence.",
+      "abstract_source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "abstract_note": "Exact abstract from the publisher version of record.",
+      "editions": [
+        {
+          "source_id": "new-myths-made-with-the-machine",
+          "source_kind": "publisher",
+          "source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+          "archive_path": "academic/new-myths-made-with-the-machine.md",
+          "published": "2026-12-07",
+          "updated": null,
+          "version_note": "Article HTML converted to Markdown with article text, headings, emphasis, citations, references, author information, funding and declarations retained. Publisher navigation, promotional content and reference-search controls omitted. Bibliographic links resolved; reference anchors made unique. The supplied publisher PDF is unchanged.",
+          "text_credit": "Rae de Lune",
+          "relationship": "edition_of_same_work"
+        }
+      ],
+      "verified_on": "2026-12-07",
+      "evidence": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+          "sha256": "71c34837a7721b6f77ce57eb5d43ae0657b4b99d79a926475a2efa92d51952cb"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1007/s42087-026-00740-w",
+          "sha256": "78bb9dc7f42c7c3c35af4e9bcc0055d1f411377b12d14d4bd4df9c24274f3fd6"
+        }
+      ],
+      "record_scope": "bibliographic work record; full publisher text and unchanged PDF included under CC BY 4.0",
+      "year": 2027,
+      "citation_year": 2027,
+      "print_date": "2027-03",
+      "citation_date": "2027-03",
+      "citation_cover_date": "2027-03-01",
+      "publication_date_note": "First published online 7 December 2026; assigned to volume 10, issue 1, article 2 (March 2027). The publisher citation uses 2027.",
+      "license_note": "Article CC BY 4.0; retain author/source credit, license link, formatting-change notice, and third-party exceptions."
     }
   ]
 }

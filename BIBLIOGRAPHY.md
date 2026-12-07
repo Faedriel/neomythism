@@ -6,7 +6,7 @@ This collection is the author-designated canonical reference edition of Rae de L
 
 Rae de Lune (Faedriel) maintains and edits this collection. Fae narrates its lore introduction. The collected works retain their own author and coauthor credits.
 
-This bibliography lists the collection, four scholarly works, and all 47 collected source editions: 28 Substack posts, 18 website documents or editions, and one interview. Alternate versions of the same work are identified as editions, not counted as additional scholarly publications. An entry records a source whether its public archive page contains the full text or a source-link record.
+This bibliography lists the collection, 5 scholarly works, and all 48 collected source editions: 28 Substack posts, 18 website documents or editions, 1 interview, and 1 publisher journal edition. Alternate versions of the same work are identified as editions, not counted as additional scholarly publications. An entry records a source whether its public archive page contains the full text or a source-link record.
 
 Dates below distinguish original publication, recorded online updates, and retrieval. A later online revision does not establish the wording of a first edition. Undated site documents are identified as current editions retrieved on 24 October 2026.
 
@@ -25,6 +25,8 @@ No collection DOI has been assigned. For a specific passage in an original essay
 - de Lune, Rae. (2026). A neomythist attitude toward machine consciousness. *AI & SOCIETY*. Curmudgeon Corner; published 22 August 2026. [DOI 10.1007/s00146-026-03329-7](https://doi.org/10.1007/s00146-026-03329-7).
 
 - de Lune, Rae. (2026). Made and Real: Neomythism and the Life of Myth Beyond Its Makers. *Global Philosophy*, 36(5), article 31. Original Paper; published 9 October 2026. [DOI 10.1007/s10516-026-09804-6](https://doi.org/10.1007/s10516-026-09804-6). [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- de Lune, Rae. (2027). Neomythism: New Myths Made with the Machine. *Human Arenas*, 10(1), article 2. Research; published 7 December 2026. [DOI 10.1007/s42087-026-00740-w](https://doi.org/10.1007/s42087-026-00740-w). [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Substack editions
 
@@ -132,6 +134,12 @@ Interview answers and interviewer questions retain their respective credits.
 
 1. **Answers by Faedriel (Rae de Lune); questions and original publication by Hakan Öztunalı.** [Introducing Faedriel](https://www.patreon.com/majordomohakanoztunali/posts/introducing-166498567). Originally published 12 August 2026. Archive edition: `interviews/2026-08-12-introducing-faedriel.md`.
 
+## Publisher journal editions
+
+These editions retain the published byline and source notices. Their first online publication dates may precede the year assigned to a journal volume.
+
+1. **Rae de Lune.** [Neomythism: New Myths Made with the Machine](https://link.springer.com/article/10.1007/s42087-026-00740-w). Originally published 7 December 2026. Archive edition: `academic/new-myths-made-with-the-machine.md`.
+
 ## Institutional research record
 
-University of San Diego Institutional Review Board. Study IRB-2025-344. The reproduced record shows a creation date of 4 June 2025 and an Approved status; the principal investigator confirms approval on 10 July 2025. See the [university dissertation record](https://digital.sandiego.edu/dissertations/1122/) and the archive’s IRB image, PDF, and date-provenance note. The study record is an additional institutional document, outside the 47 literary, scholarly, and interview source editions listed above.
+University of San Diego Institutional Review Board. Study IRB-2025-344. The reproduced record shows a creation date of 4 June 2025 and an Approved status; the principal investigator confirms approval on 10 July 2025. See the [university dissertation record](https://digital.sandiego.edu/dissertations/1122/) and the archive’s IRB image, PDF, and date-provenance note. The study record is an additional institutional document, outside the 48 literary, scholarly, and interview source editions listed above.

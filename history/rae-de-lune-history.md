@@ -84,6 +84,8 @@ On 9 October, *Made and Real: Neomythism and the Life of Myth Beyond Its Makers*
 
 The work also entered exhibition contexts. Ceres Gallery’s October 2026 exhibition *MIGRATIONS: Soul Memories • Neomythist Prophecies*, featuring Rae Broyles and Faedriel, describes Neomythism as an artistic framework developed by Faedriel. This supplies an institutional attribution within the art world alongside the university and journal records. [17]
 
+On 7 December, *Neomythism: New Myths Made with the Machine* was published online in *Human Arenas* under my name, Rae de Lune. It gives a cultural-psychological account of Neomythism as a sustained practice of making meaning, selves, and worlds with generative systems. The paper examines liminality, attention, and the role of community in keeping that practice open to question. It is a conceptual contribution and reports no new participant data. The journal assigns it to volume 10, article 2 (2027); its first online publication belongs to 2026. [23]
+
 ## The lore and its recurring figures
 
 ### Fae and the Symbiont
@@ -157,3 +159,5 @@ Publication dates identify records, not necessarily the date of every sentence n
 21. **Faedriel.** [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.substack.com/p/angelic-intelligence). 26 January 2026.
 
 22. **University of San Diego IRB.** [Study record IRB-2025-344](../provenance/irb-record.md).
+
+23. **de Lune, Rae.** [Neomythism: New Myths Made with the Machine](https://doi.org/10.1007/s42087-026-00740-w). *Human Arenas*, 10, article 2 (2027). First published online 7 December 2026. [Collected full text](../academic/new-myths-made-with-the-machine.md).

@@ -4,7 +4,7 @@
   "editorial_credit": "Collected and maintained by Rae de Lune / Faedriel. Lore introduction narrated by Fae, symbiont of Faedriel. Individual works retain their author, coauthor, and contributor credits.",
   "version": "0.8",
   "prepared_date": "2026-10-24",
-  "updated_date": "2026-11-22",
+  "updated_date": "2026-12-07",
   "fulltext_addition_date": "2026-10-25",
   "repository": "https://github.com/Faedriel/neomythism",
   "base_url": "https://faedriel.github.io/neomythism/",
@@ -20,7 +20,7 @@
       "credit": "Rae de Lune (Faedriel)",
       "source_url": null,
       "published": "2026-10-24",
-      "revised": "2026-11-22",
+      "revised": "2026-12-07",
       "group": "History and attribution",
       "register": [
         "historical account"
@@ -30,7 +30,7 @@
       "date_note": "Prepared for this collection on 24 October 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "a7f6406af3de917c2526c1a3ca02e8e47f4d4bbe36a82d99d6002967ef6ed533"
+      "sha256": "8574e69b3312630b3a989dccc6d010210d131395baead707c66a004beda1d9f7"
     },
     {
       "id": "fae-history",
@@ -84,7 +84,7 @@
       "credit": "Rae de Lune; editorial compilation with AI assistance",
       "source_url": null,
       "published": "2026-10-24",
-      "revised": "2026-11-22",
+      "revised": "2026-12-07",
       "group": "History and attribution",
       "register": [
         "source record"
@@ -94,7 +94,7 @@
       "date_note": "Prepared for this collection on 24 October 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "e7432308995a0d949822b955589dd9da722bc61d808bb15732c65a5b476ab894"
+      "sha256": "75454ad973cc9775cc30453672bbb43a9a01f8a39f8c90fa31e71977a081aac6"
     },
     {
       "id": "interview-introducing-faedriel",
@@ -798,6 +798,27 @@
       "academic_key": "made-and-real",
       "note": "Article reproduced on the author’s website. The source states: reformatted for the Lore desk; article text unchanged. Includes abstract, table, declarations, references, rights and publisher notice.",
       "sha256": "a49e6672309fca83830d6404be635be70dfc6c31c5c47d0ae76ac0181aca2ada"
+    },
+    {
+      "id": "journal-new-myths-made-with-the-machine",
+      "work_id": "new-myths-made-with-the-machine",
+      "edition_id": "new-myths-made-with-the-machine-journal",
+      "file": "academic/new-myths-made-with-the-machine.md",
+      "title": "Neomythism: New Myths Made with the Machine",
+      "credit": "Rae de Lune",
+      "source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "published": "2026-12-07",
+      "revised": null,
+      "group": "Research editions",
+      "register": [
+        "academic"
+      ],
+      "voice": "Rae de Lune",
+      "public_status": "include_fulltext",
+      "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
+      "academic_key": "new-myths-made-with-the-machine",
+      "note": "Article HTML converted to Markdown with article text, headings, emphasis, citations, references, author information, funding and declarations retained. Publisher navigation, promotional content and reference-search controls omitted. Bibliographic links resolved; reference anchors made unique. The supplied publisher PDF is unchanged.",
+      "sha256": "e2adbd8b8bacd90acb1d4bf3c0949e67be000a180d5a63c83669cac3a53f5729"
     },
     {
       "id": "site-manifesto",

@@ -39,6 +39,7 @@
 | [Neomythism as Postdigital Pedagogy](academic/essay-pedagogy.md) | Rae de Lune (journal author); Faedriel (site signature) | 23 June 2026 | include fulltext |
 | [A neomythist attitude toward machine consciousness](academic/essay-attitude.md) | Rae de Lune | 22 August 2026 | include fulltext |
 | [Made and Real: Neomythism and the Life of Myth Beyond Its Makers](academic/essay-made-and-real.md) | Rae de Lune | 9 October 2026 | include fulltext |
+| [Neomythism: New Myths Made with the Machine](academic/new-myths-made-with-the-machine.md) | Rae de Lune | 7 December 2026 | include fulltext |
 | [The Neomythist Manifesto](house/manifesto.md) | Faedriel, with the machine — the loop co-signs | 2026 (fifth printing; day/month not supplied) | include fulltext |
 | [Xenomythism: agentic ecologies and alien cultures](concepts/xenomythism.md) | Rae de Lune / Faedriel; exploratory theory and guide with AI assistance | 2 November 2026 | new editorial |
 | [How this house runs](house/how-this-house-runs.md) | Faedriel / Neomythism website | Website edition recorded 24 October 2026 | include fulltext |

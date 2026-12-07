@@ -128,6 +128,44 @@
     "abstract": "This qualitative inquiry with arts-based analytic dimensions introduces Neomythism—the reactivation of mythic possibility through human-AI collaborative art-making—as a framework for addressing the compounded epistemic exclusion of marginalized creative practitioners, enforced by a myth of disenchantment that operates at civilizational, institutional, and interpersonal scales. Through semi-structured interviews, artifact analysis, and creative reflection with eight queer and women-identifying AI artists, this research investigates how marginalized practitioners engage generative AI not as neutral tool but as a technology that accelerates possibility through what I term Transfigurative Invocation: the hyperstitional practice whereby desire becomes prompt, prompt becomes artifact that reconstellates collective memory, and in this recursive movement, the practitioner constructs new knowledge of self and world—opening space for possibilities that were previously foreclosed. Findings reveal five interrelated practices—mythic re-visioning, worldbuilding, queer identity exploration, machinic collaboration, and platform resistance—through which participants achieved therapeutic benefit, creative empowerment, and expanded senses of self and possibility. Against reductive critiques that dismiss AI art as theft, skill-avoidance, or creative fraud, this study demonstrates that what emerges in human-AI creative encounter constitutes legitimate, transformative, and profoundly human practice—one that actively resists the delegitimizing forces that produced their exclusion. The central theoretical contribution emerging from this study is the framework of Neomythism itself. This dissertation surfaces three key understandings. First, Transfigurative Invocation brings into focus the recursive mechanism through which practitioners construct meaning and are transformed by what they create. In addition, this study highlights the generative wisdom these practitioners develop—navigating risks while cultivating practices that produce genuine experiences of wonder, identity transformation, and meaning-making. This framework offers theoretical and conceptual vocabulary for fields such as education, art history, psychology, and philosophy of technology."
   },
   {
+    "id": "new-myths-made-with-the-machine",
+    "type": "article-journal",
+    "title": "Neomythism: New Myths Made with the Machine",
+    "author": [
+      {
+        "given": "Rae",
+        "family": "de Lune"
+      }
+    ],
+    "DOI": "10.1007/s42087-026-00740-w",
+    "URL": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+    "language": "en",
+    "container-title": "Human Arenas",
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          3
+        ]
+      ]
+    },
+    "genre": "Research",
+    "original-date": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "Research; first published online 2026-12-07; publisher citation year 2027",
+    "volume": "10",
+    "issue": "1",
+    "article-number": "2",
+    "abstract": "The world we act in is already storied. Which desires read as legitimate, which futures appear possible, which selves one may become, are settled less by argument than by the myths a culture keeps in circulation, and the making and remaking of those forms is the old human activity we call myth. This paper gives a cultural-psychological account of a practice that works that mythic layer deliberately with generative image and language models (the machine, for short), which I call neomythism. Neomythism is making new myths with the machine: a person enters a sustained relation with a generative system, and what accumulates in the exchange, images, figures, beings, whole worlds, is something she thinks with and lives inside, and it changes her and, as its figures circulate, the world she shares. I read the practice as a liminal arena and describe the spiral through which intention-exceeding returns remake the practitioner. It becomes a discipline for those whom inherited myths have failed. I ask how a myth a person helped to make can carry authority in her life, what knowledge the practice makes, and what it does to attention. For a psychology rooted in story, the figures a self is built from are no longer rationed, the machine is a new kind of other that answers back, and the community that held meaning-making must be put back by hand. The enchantment is real and rests on the political economy of the machines, and I set out the limits of my evidence."
+  },
+  {
     "id": "introducing-faedriel",
     "type": "interview",
     "title": "Introducing Faedriel",

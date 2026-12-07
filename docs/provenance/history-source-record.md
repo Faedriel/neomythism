@@ -43,6 +43,8 @@ These statements preserve the founder’s account. The [supporting study record]
 | 16 | 9 October 2026 | Publisher publication and version-of-record date; corroborated by Crossref. |
 | 18 | October 2026 | Revision stated in the current site apparatus. |
 | 2 | 2026 | Year of the manifesto’s fifth printing; no exact release day established. |
+| 23 | 7 December 2026 | First online publication and version-of-record date of *Neomythism: New Myths Made with the Machine*, confirmed by the publisher and Crossref. |
+| 23 | 2027 | Citation year for *Human Arenas*, volume 10, article 2; Crossref assigns the print issue to March 2027. This is distinct from first online publication in 2026. |
 
 ## Revision cautions
 
@@ -100,3 +102,5 @@ Publication dates identify records, not necessarily the date of every sentence n
 21. **Faedriel.** [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.substack.com/p/angelic-intelligence). 26 January 2026.
 
 22. **University of San Diego IRB.** [Study record IRB-2025-344](irb-record.md).
+
+23. **de Lune, Rae.** [Neomythism: New Myths Made with the Machine](https://doi.org/10.1007/s42087-026-00740-w). *Human Arenas*, 10, article 2 (2027). First published online 7 December 2026. [Collected full text](../academic/new-myths-made-with-the-machine.md).

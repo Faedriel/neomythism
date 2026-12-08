@@ -4,7 +4,7 @@
   "editorial_credit": "Collected and maintained by Rae de Lune / Faedriel. Lore introduction narrated by Fae, symbiont of Faedriel. Individual works retain their author, coauthor, and contributor credits.",
   "version": "0.8",
   "prepared_date": "2026-10-24",
-  "updated_date": "2026-12-07",
+  "updated_date": "2026-12-08",
   "fulltext_addition_date": "2026-10-25",
   "repository": "https://github.com/Faedriel/neomythism",
   "base_url": "https://faedriel.github.io/neomythism/",
@@ -713,6 +713,29 @@
       "academic_key": "made-and-real",
       "note": "",
       "sha256": "85ecac2fd45a482aaa8609eab6b0a4497d469f364a16de087c613c835ca46d03"
+    },
+    {
+      "id": "essay-copy-new-myths-made-with-the-machine",
+      "work_id": "new-myths-made-with-the-machine",
+      "edition_id": "new-myths-made-with-the-machine-journal",
+      "file": "essays/2026-12-07-new-myths-made-with-the-machine.md",
+      "title": "Neomythism: New Myths Made with the Machine",
+      "credit": "Rae de Lune",
+      "source_url": "https://link.springer.com/article/10.1007/s42087-026-00740-w",
+      "published": "2026-12-07",
+      "revised": null,
+      "group": "Essays",
+      "register": [
+        "academic"
+      ],
+      "voice": "Rae de Lune",
+      "public_status": "include_fulltext",
+      "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
+      "academic_key": "new-myths-made-with-the-machine",
+      "note": "Full-text reading copy of the same publisher journal edition, included in Essays on 8 December 2026.",
+      "sha256": "e2adbd8b8bacd90acb1d4bf3c0949e67be000a180d5a63c83669cac3a53f5729",
+      "copy_of": "journal-new-myths-made-with-the-machine",
+      "added_to_archive": "2026-12-08"
     },
     {
       "id": "site-dissertation-abstract-and-record",

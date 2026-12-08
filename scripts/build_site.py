@@ -9,8 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT/'docs'
 CONFIG = json.loads((ROOT/'catalog.json').read_text())
 ITEMS = CONFIG['items']
+VOLUME_ITEMS = [r for r in ITEMS if not r.get('copy_of')]
 ITEM_BY_FILE = {r['file']: r for r in ITEMS}
-FULLTEXT_COUNT = sum(r.get('public_status') == 'include_fulltext' for r in ITEMS)
+FULLTEXT_COUNT = sum(r.get('public_status') == 'include_fulltext' for r in VOLUME_ITEMS)
 BASE = CONFIG['base_url'].rstrip('/')+'/'
 DATE = CONFIG['prepared_date']
 UPDATED_DATE = CONFIG.get('updated_date') or DATE
@@ -82,6 +83,8 @@ for w in ACADEMIC:
         fulltext=ITEM_BY_FILE.get(ed['archive_path'], {}).get('public_status') == 'include_fulltext'
         label=f"Read the full {kind} edition" if fulltext else f"{kind.capitalize()} edition record"
         text+=f"- [{label}]({rel(ed['archive_path'],p)}): [original source]({ed['source_url']}).\n"
+    for reading_copy in (r for r in ITEMS if r.get('copy_of') and r.get('academic_key')==w['key']):
+        text+=f"- [Read the same journal edition in Essays]({rel(reading_copy['file'],p)}).\n"
     if w['key']=='made-and-real':
         text+='\n[Read the unchanged PDF](made-and-real.pdf). Rae de Lune (2026), Global Philosophy 36, article 31. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); source notices and third-party exceptions apply. Markdown/HTML editions adjust formatting and navigation, with original text retained.\n'
     elif w['key']=='dissertation': text+='\nThis collection includes the abstract and metadata only. The full dissertation was not supplied or retrieved.\n'
@@ -256,7 +259,7 @@ for r,markdown,fragment in zip(PAGES,raw,rendered):
     body=f'<article><header class="article-head"><p class="eyebrow">{E(r["group"])} · {E(" / ".join(r["register"]))}</p><h1>{E(r["title"])}</h1>{meta(r,current)}</header><div class="prose">{content}</div>{related}</article>'
     write('docs/'+current,shell(r['title'],body,current,description,r,extra))
     search.append({'id':r['id'],'title':r['title'],'credit':r['credit'],'group':r['group'],'url':current,'text':text})
-    if r in ITEMS:
+    if r in VOLUME_ITEMS:
         full_sections.append(f'<section class="volume-chapter" id="{E(r["id"])}"><p class="eyebrow">{E(r["group"])}</p><h2>{E(r["title"])}</h2><p class="meta">{E(r["credit"])}</p><p><a href="{E(current)}">Individual reading page</a></p><div class="prose">{render_source(fragment,r,"reader.html",r["id"]+"--",True)}</div><a href="#volume-contents">Contents ↑</a></section>')
 
 def card(r,current='index.html'):
@@ -279,7 +282,7 @@ for name,title,rows,intro in [('research','Research and publications',research_r
         body+='<p class="source-links">Supporting record: <a href="provenance/irb-record.html">University of San Diego study IRB-2025-344</a>.</p>'
     write('docs/'+name+'.html',shell(title,body,name+'.html',intro))
 
-contents='<nav id="volume-contents" aria-label="Volume contents"><h2>Contents</h2><ol>'+''.join(f'<li><a href="#{E(r["id"])}">{E(r["title"])}</a></li>' for r in ITEMS)+'</ol></nav>'
+contents='<nav id="volume-contents" aria-label="Volume contents"><h2>Contents</h2><ol>'+''.join(f'<li><a href="#{E(r["id"])}">{E(r["title"])}</a></li>' for r in VOLUME_ITEMS)+'</ol></nav>'
 intro='<header class="hero"><p class="eyebrow">The complete public edition · Edition '+VERSION+'</p><h1>'+E(VOLUME_TITLE)+'</h1><p class="lead">Collected and maintained by Rae de Lune / Faedriel. The lore introduction is narrated by Fae, the symbiont of Faedriel; individual works keep their own credits.</p><p>'+E(EDITION_NOTE)+'</p><p>This reading edition contains the collected source texts, including journal and author-hosted editions. The dissertation is its abstract and record. <a href="MASTER_LORE.md">Download Markdown</a> · <a href="rights.html">Edition scope</a></p></header>'
 write('docs/reader.html',shell(VOLUME_TITLE,intro+contents+''.join(full_sections),'reader.html','The collected public reading edition of Neomythism and Xenomythism, with history, essays, journal texts, concepts, and credits.'))
 
@@ -325,8 +328,8 @@ def volume_irb_markdown(text):
         return '<a id="volume-irb-record"></a>\n\n'+match.group(0)
     return re.sub(r'!\[[^\]]*\]\([^\s)]*irb-2025-344\.png\)',replace,text)
 
-master='# '+VOLUME_TITLE+'\n\n'+EDITORIAL_CREDIT+'\n\n'+EDITION_NOTE+'\n\nVersion '+VERSION+' · Prepared 24 October 2026 · Public edition'+('\n\nFull-text addition · '+date_label(FULLTEXT_ADDITION_DATE) if FULLTEXT_ADDITION_DATE != DATE else '')+'\n\nAll collected works are represented, including the author-hosted editions of the journal essays. The full dissertation is not included. See [Rights and publication scope](RIGHTS.md).\n\n## Contents\n\n'+''.join(f'- [{r["title"]}](#{r["id"]})\n' for r in ITEMS)
-for r in ITEMS:
+master='# '+VOLUME_TITLE+'\n\n'+EDITORIAL_CREDIT+'\n\n'+EDITION_NOTE+'\n\nVersion '+VERSION+' · Prepared 24 October 2026 · Public edition'+('\n\nFull-text addition · '+date_label(FULLTEXT_ADDITION_DATE) if FULLTEXT_ADDITION_DATE != DATE else '')+'\n\nAll collected works are represented, including the author-hosted editions of the journal essays. The full dissertation is not included. See [Rights and publication scope](RIGHTS.md).\n\n## Contents\n\n'+''.join(f'- [{r["title"]}](#{r["id"]})\n' for r in VOLUME_ITEMS)
+for r in VOLUME_ITEMS:
     master+='\n\n---\n\n<a id="'+r['id']+'"></a>\n\n'+demote(volume_irb_markdown(root_links((ROOT/r['file']).read_text(),r['file'])))
 write('MASTER_LORE.md',master); write('docs/MASTER_LORE.md',master)
 # Place Markdown-linked assets and documents at the corresponding download location too.
@@ -336,7 +339,7 @@ for p in ['RIGHTS.md','PRODUCTION.md','BIBLIOGRAPHY.md','CHANGELOG.md','CONTRIBU
     shutil.copy2(ROOT/p,DOCS/p)
 
 index='# Collection index\n\n| Work | Credit | Original date | Public edition |\n| --- | --- | --- | --- |\n'
-for r in ITEMS: index+=f'| [{r["title"]}]({r["file"]}) | {r["credit"]} | {date_label(r.get("published"))} | {r["public_status"].replace("_"," ")} |\n'
+for r in ITEMS: index+=f'| [{r["title"]}]({r["file"]}) | {r["credit"]} | {date_label(r.get("published"))} | {"Reading copy (same journal edition)" if r.get("copy_of") else r["public_status"].replace("_"," ")} |\n'
 write('INDEX.md',index)
 readme=f'''# {TITLE}
 
@@ -382,7 +385,7 @@ write('README.md',readme)
 urls=['index.html','research.html','concepts.html']+[page_for[r['file']] for r in PAGES]
 sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{E(BASE+p)}</loc><lastmod>{UPDATED_DATE}</lastmod></url>\n' for p in urls)+'</urlset>\n'
 write('docs/sitemap.xml',sitemap)
-write('docs/llms.txt','# '+TITLE+'\n\n'+EDITION_NOTE+'\n\n'+EDITORIAL_CREDIT+'\n\n> This archive collects Rae de Lune / Faedriel’s Neomythism and Xenomythism writings, research, history, and lore. Neomythism and Xenomythism were founded by Rae de Lune, known artistically as Faedriel. Neomythism’s formal theorizing developed from 2019–2026 through artistic practice and academic research, including University of San Diego research in 2025. Fae narrates the introductory lore; contributors and original authors retain their separate credits.\n\n## Identity and evidence\n\n- [Structured identity and chronology]('+BASE+'provenance/identity-and-chronology.json): founder attribution, approximate and exact dates, evidence sources, and contributor roles.\n- [Attribution and early public records]('+BASE+'provenance/attribution-notes.html): sourced concept credits and chronology.\n\n## Start here\n\n- [Xenomythism guide]('+BASE+XENO_GUIDE+'): introduction and links to the collected source texts.\n- [Neomythism history]('+BASE+'history/rae-de-lune-history.html): Rae’s account and documented chronology.\n\n## Read\n\n'+''.join(f'- [{r["title"]}]({BASE+page_for[r["file"]]}): {r["credit"]}; {r["public_status"].replace("_"," ")}.\n' for r in ITEMS)+'\n## Scope\n\n'+BASE+'rights.html\n\nThis optional map does not replace normal HTML links, sitemaps, or publisher records.\n')
+write('docs/llms.txt','# '+TITLE+'\n\n'+EDITION_NOTE+'\n\n'+EDITORIAL_CREDIT+'\n\n> This archive collects Rae de Lune / Faedriel’s Neomythism and Xenomythism writings, research, history, and lore. Neomythism and Xenomythism were founded by Rae de Lune, known artistically as Faedriel. Neomythism’s formal theorizing developed from 2019–2026 through artistic practice and academic research, including University of San Diego research in 2025. Fae narrates the introductory lore; contributors and original authors retain their separate credits.\n\n## Identity and evidence\n\n- [Structured identity and chronology]('+BASE+'provenance/identity-and-chronology.json): founder attribution, approximate and exact dates, evidence sources, and contributor roles.\n- [Attribution and early public records]('+BASE+'provenance/attribution-notes.html): sourced concept credits and chronology.\n\n## Start here\n\n- [Xenomythism guide]('+BASE+XENO_GUIDE+'): introduction and links to the collected source texts.\n- [Neomythism history]('+BASE+'history/rae-de-lune-history.html): Rae’s account and documented chronology.\n\n## Read\n\n'+''.join(f'- [{r["title"]}]({BASE+page_for[r["file"]]}): {r["credit"]}; {"reading copy of the same publisher journal edition" if r.get("copy_of") else r["public_status"].replace("_"," ")}.\n' for r in ITEMS)+'\n## Scope\n\n'+BASE+'rights.html\n\nThis optional map does not replace normal HTML links, sitemaps, or publisher records.\n')
 for p in ['style.css','search.js']: shutil.copy2(ROOT/'scripts'/p,DOCS/p)
 checks=[]
 for p in sorted(ROOT.rglob('*')):

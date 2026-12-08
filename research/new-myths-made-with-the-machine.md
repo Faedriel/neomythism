@@ -16,5 +16,6 @@ The world we act in is already storied. Which desires read as legitimate, which 
 ## Editions and access
 
 - [Read the full publisher edition](../academic/new-myths-made-with-the-machine.md): [original source](https://link.springer.com/article/10.1007/s42087-026-00740-w).
+- [Read the same journal edition in Essays](../essays/2026-12-07-new-myths-made-with-the-machine.md).
 
 [Read the unchanged publisher PDF](../assets/documents/new-myths-made-with-the-machine.pdf). Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); source notices and third-party exceptions apply. The reading edition retains the published text and credits while adapting formatting and navigation for this archive.

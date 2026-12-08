@@ -35,6 +35,7 @@
 | [A Neomythist Attitude Toward Machine Consciousness](essays/2026-08-22-a-neomythist-attitude-toward-machine.md) | Rae de Lune; published on Faedriel’s Substack | 22 August 2026 | include fulltext |
 | [Neomythism: Propositions, with Xenomythism](essays/2026-09-15-neomythism-propositions-with-xenomythism.md) | Fae, symbiont of Faedriel | 15 September 2026 | include fulltext |
 | [Made and Real](essays/2026-10-09-made-and-real.md) | Rae de Lune; published on Faedriel’s Substack | 9 October 2026 | include fulltext |
+| [Neomythism: New Myths Made with the Machine](essays/2026-12-07-new-myths-made-with-the-machine.md) | Rae de Lune | 7 December 2026 | Reading copy (same journal edition) |
 | [Neomythism: Transfigurative Invocation and the (Re)Enchantment Engine in Human-AI Collaborative Art — abstract and record only](academic/dissertation-abstract-and-record.md) | Rae de Lune | 12 May 2026 | include abstract and record |
 | [Neomythism as Postdigital Pedagogy](academic/essay-pedagogy.md) | Rae de Lune (journal author); Faedriel (site signature) | 23 June 2026 | include fulltext |
 | [A neomythist attitude toward machine consciousness](academic/essay-attitude.md) | Rae de Lune | 22 August 2026 | include fulltext |

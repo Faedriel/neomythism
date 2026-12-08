@@ -1,12 +1,20 @@
 # Publication record
 
+## Essays reading copy · 8 December 2026
+
+Added the complete [Neomythism: New Myths Made with the Machine](essays/2026-12-07-new-myths-made-with-the-machine.md) to Essays. This is a reading copy of the same publisher journal edition already held under Research editions; the complete volume includes the article once.
+
+## Human Arenas article · 7 December 2026
+
+Added the complete [Neomythism: New Myths Made with the Machine](academic/new-myths-made-with-the-machine.md), by Rae de Lune, and its unchanged [publisher PDF](assets/documents/new-myths-made-with-the-machine.pdf), under CC BY 4.0. First published online 7 December 2026, the article is cited as *Human Arenas* 10, article 2 (2027), [doi:10.1007/s42087-026-00740-w](https://doi.org/10.1007/s42087-026-00740-w). It was added to the research records, bibliography, search, complete volume, and history.
+
 ## Full-text addition · 25 October 2026
 
 Added the complete author-hosted Substack and website editions of [Neomythism as Postdigital Pedagogy](essays/2026-06-23-neomythism-as-postdigital-pedagogy.md) and [A Neomythist Attitude Toward Machine Consciousness](essays/2026-08-22-a-neomythist-attitude-toward-machine.md), with permission confirmed by Rae de Lune. The original words, author credits, publication dates, source notices, and DOI links are retained. Both works are readable in the library and complete volume and included in search. This addition preserves all existing commits and their timestamps.
 
 ## Editorial update · 24 October 2026
 
-Recorded Rae’s clarified account of formal theorizing from 2019–2026 through artistic practice and academic research, with June 2025 as a University of San Diego research milestone. Condensed the source and attribution notes and consolidated the IRB screenshot to one reproduction in the complete volume. Original published essays, interview text, publication dates, and contributor credits are retained. The update is a new commit that preserves the existing publication history and timestamps.
+Recorded Rae’s clarified account of formal theorizing from 2019–2026 through artistic practice and academic research, with June 2025 as a University of San Diego research milestone. Original published essays, interview text, publication dates, and contributor credits are retained. The update is a new commit that preserves the existing publication history and timestamps.
 
 ## Public edition 0.8 · 24 October 2026
 

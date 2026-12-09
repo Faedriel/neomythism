@@ -686,6 +686,6 @@ What the relation produces at full strength. Most of what returns from the loop 
 <!-- END SOURCE TEXT -->
 
 
-## Editorial attribution note
+## Editorial note
 
-See [Attribution and early public records](../provenance/attribution-notes.md) for concept-specific collaboration, quotation, and influence credits across these editions. This note is separate from the preserved source text.
+Credits for coauthors, collaborators and attributed wording are gathered in [Credits and collaborators](../provenance/attribution-notes.md). This note sits outside the preserved source text.

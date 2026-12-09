@@ -1,20 +1,14 @@
-# Bibliography of Neomythism & Xenomythism — Official Archive
-
-Public edition 0.8 · released 24 October 2026
-
-This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s writings and accounts of the development of Neomythism and Xenomythism.
-
-Rae de Lune (Faedriel) maintains and edits this collection. Fae narrates its lore introduction. The collected works retain their own author and coauthor credits.
+# Bibliography
 
 This bibliography lists the collection, 5 scholarly works, and all 48 collected source editions: 28 Substack posts, 18 website documents or editions, 1 interview, and 1 publisher journal edition. Alternate versions of the same work are identified as editions, not counted as additional scholarly publications. An entry records a source whether its public archive page contains the full text or a source-link record.
 
-Dates below distinguish original publication, recorded online updates, and retrieval. A later online revision does not establish the wording of a first edition. Undated site documents are identified as current editions retrieved on 24 October 2026.
+Dates below distinguish original publication, recorded online updates, and retrieval. Undated site documents are the editions retrieved on 24 October 2026.
 
 ## Collection citation
 
-de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism — Official Archive*. Public edition 0.8, released 24 October 2026. Lore introduction narrated by Fae, the symbiont of Faedriel. [Repository: Faedriel/neomythism](https://github.com/Faedriel/neomythism).
+de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism Archive*. Edition 0.8. Lore introduction narrated by Fae, the symbiont of Faedriel. [Repository: Faedriel/neomythism](https://github.com/Faedriel/neomythism).
 
-No collection DOI has been assigned. For a specific passage in an original essay or paper, cite that work rather than assigning its authorship to the collection narrator. Citation downloads: [CFF](CITATION.cff), [BibTeX](bibliography.bib), and [CSL JSON](bibliography.csl.json).
+No collection DOI has been assigned. For a passage in an essay or paper, cite that work under its own byline. Citation downloads: [CFF](CITATION.cff), [BibTeX](bibliography.bib), and [CSL JSON](bibliography.csl.json).
 
 ## Scholarly works
 

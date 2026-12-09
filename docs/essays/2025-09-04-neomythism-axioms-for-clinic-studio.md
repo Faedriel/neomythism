@@ -279,6 +279,6 @@ Desire is a **chorus**, not a monologue. Girard shows it imitating; Lacan hears 
 **Faedriel**, a licensed clinical psychologist researching how AI reorganizes identity, community, and power—work I pursue through arts‑based qualitative inquiry (autoethnographic vignettes, practice‑based research, and hermeneutic/poetic analysis). In parallel, I operate a private practice where AI is increasingly braided into clinical life—not only as gadgetry, but as a **mythic instrument** that co‑authors images, sound, and language with patients in ways that reframe self‑story and shared world. <strong>The clinic is my lab; the artwork is my data; the body is the archive.</strong>
 
 
-## Editorial attribution note
+## Editorial note
 
-See [Attribution and early public records](../provenance/attribution-notes.md) for concept-specific collaboration, quotation, and influence credits across these editions. This note is separate from the preserved source text.
+Credits for coauthors, collaborators and attributed wording are gathered in [Credits and collaborators](../provenance/attribution-notes.md). This note sits outside the preserved source text.

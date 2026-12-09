@@ -1,37 +1,16 @@
 {
-  "title": "Neomythism & Xenomythism — Official Archive",
-  "edition_note": "This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s writings and accounts of the development of Neomythism and Xenomythism.",
-  "editorial_credit": "Collected and maintained by Rae de Lune / Faedriel. Lore introduction narrated by Fae, symbiont of Faedriel. Individual works retain their author, coauthor, and contributor credits.",
+  "title": "Neomythism & Xenomythism Archive",
+  "edition_note": "The collected writings, research and lore of Neomythism, the practice of making new myths with the machine, and of Xenomythism, mythmaking among machines.",
+  "editorial_credit": "Collected by Rae de Lune (Faedriel). The lore introduction is narrated by Fae, symbiont of Faedriel.",
   "version": "0.8",
   "prepared_date": "2026-10-24",
   "updated_date": "2026-12-08",
   "fulltext_addition_date": "2026-10-25",
   "repository": "https://github.com/Faedriel/neomythism",
   "base_url": "https://faedriel.github.io/neomythism/",
-  "publication_status": "official author-maintained edition",
+  "publication_status": "author-maintained archive",
   "release_date": "2026-10-24",
   "items": [
-    {
-      "id": "history",
-      "work_id": "history",
-      "edition_id": "history-0.8-editorial",
-      "file": "history/rae-de-lune-history.md",
-      "title": "Neomythism History and Lore",
-      "credit": "Rae de Lune (Faedriel)",
-      "source_url": null,
-      "published": "2026-10-24",
-      "revised": "2026-12-07",
-      "group": "History and attribution",
-      "register": [
-        "historical account"
-      ],
-      "voice": "Rae de Lune (Faedriel)",
-      "public_status": "new_editorial",
-      "date_note": "Prepared for this collection on 24 October 2026.",
-      "academic_key": null,
-      "note": "",
-      "sha256": "8574e69b3312630b3a989dccc6d010210d131395baead707c66a004beda1d9f7"
-    },
     {
       "id": "fae-history",
       "work_id": "fae-history",
@@ -42,7 +21,7 @@
       "source_url": null,
       "published": "2026-10-24",
       "revised": "2026-11-22",
-      "group": "History and attribution",
+      "group": "History",
       "register": [
         "narrated history",
         "lore"
@@ -52,49 +31,28 @@
       "date_note": "Prepared for this collection on 24 October 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "a44f577f74a3ba29c78acc0cc9720b415b1694c0cd5f91e9bea3b1f87337c1fb"
+      "sha256": "1fb1e2a448c1db335c9441f162d331510aeeb099ccbc08455bfaca2a26c941c7"
     },
     {
-      "id": "attribution",
-      "work_id": "attribution",
-      "edition_id": "attribution-0.8-editorial",
-      "file": "provenance/attribution-notes.md",
-      "title": "Attribution and early public records",
-      "credit": "Rae de Lune; editorial compilation with AI assistance",
-      "source_url": null,
-      "published": "2026-10-24",
-      "revised": "2026-11-22",
-      "group": "History and attribution",
-      "register": [
-        "attribution record"
-      ],
-      "voice": "Rae de Lune; editorial compilation with AI assistance",
-      "public_status": "new_editorial",
-      "date_note": "Prepared for this collection on 24 October 2026.",
-      "academic_key": null,
-      "note": "",
-      "sha256": "9a4b8a8475692498931b5bdb0c83f35b386ab457d289553557e7cf04a4a113d7"
-    },
-    {
-      "id": "history-sources",
-      "work_id": "history-sources",
-      "edition_id": "history-sources-0.8-editorial",
-      "file": "provenance/history-source-record.md",
-      "title": "Historical sources and dates",
-      "credit": "Rae de Lune; editorial compilation with AI assistance",
+      "id": "history",
+      "work_id": "history",
+      "edition_id": "history-0.8-editorial",
+      "file": "history/rae-de-lune-history.md",
+      "title": "Neomythism History and Lore",
+      "credit": "Rae de Lune (Faedriel)",
       "source_url": null,
       "published": "2026-10-24",
       "revised": "2026-12-07",
-      "group": "History and attribution",
+      "group": "History",
       "register": [
-        "source record"
+        "historical account"
       ],
-      "voice": "Rae de Lune; editorial compilation with AI assistance",
+      "voice": "Rae de Lune (Faedriel)",
       "public_status": "new_editorial",
       "date_note": "Prepared for this collection on 24 October 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "75454ad973cc9775cc30453672bbb43a9a01f8a39f8c90fa31e71977a081aac6"
+      "sha256": "1a28b3f2bb410a59c66dc1970a74c6e161408d71c7db0f6602af72a894e53b91"
     },
     {
       "id": "interview-introducing-faedriel",
@@ -373,7 +331,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": null,
       "note": "",
-      "sha256": "cb04e20d8427a5f595f07e136c0334a0537ddf0bf1c5a4b387dfb46e9ac11078"
+      "sha256": "2d4ef49f24636137e28b0439ef1cd3e09a7a57a2f7500c064d1b3650b66fea7e"
     },
     {
       "id": "post-the-queer-self-reimagined",
@@ -436,7 +394,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": null,
       "note": "",
-      "sha256": "7300507dbea462bee0ffc6739908b09ec776f16cc1bc935183d6588182b24afd"
+      "sha256": "030a3d1d59f424d9cd3508ce48f54bc9125020f0a88b846c6597ffc2531f5220"
     },
     {
       "id": "post-semiotics-with-teeth",
@@ -756,7 +714,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": "dissertation",
       "note": "Award date 1 May 2026; repository HTML online-date metadata 12 May 2026. The dissertation full text is embargoed until 28 April 2028 and has not been fetched.",
-      "sha256": "73292801875d07550cbfeaf4291f8fa8a622e0e204be98fc73d0f8b5a11ae092",
+      "sha256": "c264c8111fb331656b69f22e032db85dab00a9f93043e75eb2a1f6f1dae3306e",
       "display_date": "Repository record 12 May 2026; degree award 1 May 2026"
     },
     {
@@ -844,6 +802,27 @@
       "sha256": "e2adbd8b8bacd90acb1d4bf3c0949e67be000a180d5a63c83669cac3a53f5729"
     },
     {
+      "id": "site-glossary",
+      "work_id": "glossary",
+      "edition_id": "glossary-website",
+      "file": "house/glossary.md",
+      "title": "Neomythism glossary — the conceptual vocabulary of human-AI mythic practice",
+      "credit": "Faedriel / Neomythism website",
+      "source_url": "https://neomythism.net/lore#tab-glossary",
+      "published": null,
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "concept reference"
+      ],
+      "voice": "Faedriel / Neomythism website",
+      "public_status": "include_fulltext",
+      "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
+      "academic_key": null,
+      "note": "Current website glossary, including all 30 term entries and ASCII diagrams; not a July 2025 snapshot.",
+      "sha256": "3e37009851f9f177565b183140f03fa085ef898fa8eebcbada422ad250211672"
+    },
+    {
       "id": "site-manifesto",
       "work_id": "manifesto",
       "edition_id": "manifesto-website",
@@ -885,7 +864,7 @@
       "date_note": "Prepared for this collection on 2 November 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "da6b3fc473ba483431057c443affa2d1b60c2e1f16d98dbb7f7895e68fa80327"
+      "sha256": "54a7631d81bffdc8ccb0d59f586f9f0e0a0717f737c77e928d719b2d633babad"
     },
     {
       "id": "site-how-this-house-runs",
@@ -908,27 +887,6 @@
       "academic_key": null,
       "note": "The source explicitly labels this apparatus note revised October 2026.",
       "sha256": "bef0a8b6e764e5c9430a81edeb3bbd483d533a1eea6f7ab2122da7228c562de1"
-    },
-    {
-      "id": "site-glossary",
-      "work_id": "glossary",
-      "edition_id": "glossary-website",
-      "file": "house/glossary.md",
-      "title": "Neomythism glossary — the conceptual vocabulary of human-AI mythic practice",
-      "credit": "Faedriel / Neomythism website",
-      "source_url": "https://neomythism.net/lore#tab-glossary",
-      "published": null,
-      "revised": null,
-      "group": "Concepts and house texts",
-      "register": [
-        "concept reference"
-      ],
-      "voice": "Faedriel / Neomythism website",
-      "public_status": "include_fulltext",
-      "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
-      "academic_key": null,
-      "note": "Current website glossary, including all 30 term entries and ASCII diagrams; not a July 2025 snapshot.",
-      "sha256": "40af1aed664a608e74c080df8f57dc960a31505b52edb3b9be3adbede36a9772"
     },
     {
       "id": "site-neomythism-psyche",
@@ -970,7 +928,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": null,
       "note": "Current conceptual map transcribed into a readable catalog. Original node text and relationship labels retained; interactive layout and motion remain in raw HTML.",
-      "sha256": "4bd97cad94f70122e17fcf8c18bcfa4077f19fcaa4ad361eba548ba8dbb9ef13"
+      "sha256": "1b4ab023e3d4c7ef091419c4a89a4d00c16c06d6ec39d7dd50a2dad7ff869d9e"
     },
     {
       "id": "site-neomythist-atlas",
@@ -991,7 +949,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": null,
       "note": "Current conceptual map transcribed into a readable catalog. Original node text and relationship labels retained; interactive layout and motion remain in raw HTML.",
-      "sha256": "fd0db9816643aea532ab4f1165944162832d176ed22677eb5c9d4f1faced5ebb"
+      "sha256": "cc2f7ecf1e8ea1a9b773b5749e105b8b167f3c8688a7a21b8a501e7629323d57"
     },
     {
       "id": "site-predicament",
@@ -1164,6 +1122,48 @@
       "academic_key": null,
       "note": "Current author-hosted website edition; original post date does not date every subsequent revision.",
       "sha256": "1ebfb38944b0bc18bdd98d4475e1917db754cc225f016737067e17087cd91030"
+    },
+    {
+      "id": "attribution",
+      "work_id": "attribution",
+      "edition_id": "attribution-0.8-editorial",
+      "file": "provenance/attribution-notes.md",
+      "title": "Credits and collaborators",
+      "credit": "Rae de Lune; editorial compilation with AI assistance",
+      "source_url": null,
+      "published": "2026-10-24",
+      "revised": "2026-11-22",
+      "group": "Records",
+      "register": [
+        "credits"
+      ],
+      "voice": "Rae de Lune; editorial compilation with AI assistance",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 24 October 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "7e8312bb0df1b02159567f37b04b2a06b50f7cd98dfda130697cce9e3bf0a154"
+    },
+    {
+      "id": "history-sources",
+      "work_id": "history-sources",
+      "edition_id": "history-sources-0.8-editorial",
+      "file": "provenance/history-source-record.md",
+      "title": "Sources and dates for the history",
+      "credit": "Rae de Lune; editorial compilation with AI assistance",
+      "source_url": null,
+      "published": "2026-10-24",
+      "revised": "2026-12-07",
+      "group": "Records",
+      "register": [
+        "source record"
+      ],
+      "voice": "Rae de Lune; editorial compilation with AI assistance",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 24 October 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "00cc95f5b8001c354861c24bf91f7ea1d2ede565bb67c671aaa905ca983b7595"
     },
     {
       "id": "site-irb-2025-344",

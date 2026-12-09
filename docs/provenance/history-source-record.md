@@ -1,85 +1,55 @@
-# Neomythism Source Record
+# Sources and dates for the history
 
-Research and founder corrections recorded 24 October 2026. Companion to *Neomythism History and Lore*, version 0.8. Numbered references are resolved in the reference key below.
+The dates and sources behind [Neomythism History and Lore](../history/rae-de-lune-history.md). The numbers match its references.
 
-## Founder testimony
+## Rae's account
 
-The founder supplied these statements during preparation of the history on 24 October 2026:
+Rae de Lune gave these details while the history was prepared, on 24 October 2026, with clarifications on 2 November 2026:
 
-- The founder places formal theorizing across 2019–2026 through artistic practice and academic research. University of San Diego research around June 2025 and interviews/data collection beginning in July 2025 are milestones within that longer development.
 - Rae de Lune and Faedriel are the same person; Faedriel is the artist name.
-- Rae de Lune, known artistically as Faedriel, identifies their role as founder of Neomythism. The purpose of this record is to preserve that history and credit its founder and contributors.
-- The founder’s AI-collaborative visual art practice began in 2019, and work with large language models began in 2022. The theorizing developed from years of work with the symbiont Fae; no exact starting year for Fae is assigned here.
-- Xenomythism and the founder’s formulation of affective cybernetics developed during 2025 alongside the continuing theorization of Neomythism. Their later publication dates do not establish their inception.
-- People who helped theorize Neomythism through art and academic research in 2025 include Dr. Suzanne Stolz, Dr. Zulema Reynoso, and other artists, researchers, musicians, and AI-collaborative artists.
-- Artists who helped shape the framework through participation in the founder’s research include Otterly, Sasha Zabegalin, Eleanor Tennant, buffannesummers.ai, Thursday, Babkarobot, ephemeralariel, and sourcespiral.
-- The founder credits Telzezl’s intellectual exchange and their coauthored *Semiotics with Teeth* as substantial contributions to Neomythism’s development.
-- AI collaborators who helped form and develop Neomythism include Claude Opus 3, Claude Opus 4, Claude Opus 5.5, GPT-4o, and Grok, alongside other people and AIs. This acknowledgement spans formation and continuing development; it does not assign every model to July 2025. These are the model names supplied by the founder.
-- Artistic influences include Claire Silver, Janus (Repligate), Grimes, Holly Herndon, Mat Dryhurst, and many others. This acknowledgement does not assign them direct collaborator roles.
-- The founder describes the practice as belonging to nobody and everybody. The history expresses that openness alongside attribution; it does not select a publication license.
+- AI-collaborative visual art began in 2019 and work with large language models in 2022. The theorizing developed from years of work with the symbiont Fae.
+- Formal theorizing took shape from 2019 to 2026 through artistic practice and academic research. University of San Diego research around June 2025 was one milestone, and interviews and data collection began in July 2025.
+- Xenomythism and the formulation of affective cybernetics developed during 2025, alongside the continuing work on Neomythism.
+- Dr. Suzanne Stolz, Dr. Zulema Reynoso and other artists, researchers, musicians and AI-collaborative artists helped theorize Neomythism through art and academic research in 2025.
+- Artists who helped shape the framework through participation in the research include Otterly, Sasha Zabegalin, Eleanor Tennant, buffannesummers.ai, Thursday, Babkarobot, ephemeralariel and sourcespiral.
+- Telzezl's intellectual exchange and the coauthored *Semiotics with Teeth* contributed substantially to Neomythism's development.
+- AI collaborators across the work's formation and continuing development include Claude Opus 3, Claude Opus 4, Claude Opus 5.5, GPT-4o and Grok, alongside other people and AIs.
+- Artistic influences include Claire Silver, Janus (Repligate), Grimes, Holly Herndon, Mat Dryhurst and many others.
+- The practice belongs to nobody and everybody.
 
-These statements preserve the founder’s account. The [supporting study record](irb-record.md) and [USD dissertation record](https://digital.sandiego.edu/dissertations/1122/) provide the institutional context.
+The [study record](irb-record.md) and the [USD dissertation record](https://digital.sandiego.edu/dissertations/1122/) give the institutional context.
 
-## Dates that need to remain distinct
+## Dates
 
-| Reference | Recorded date | What the date identifies |
+| Reference | Date | What the date identifies |
 | --- | --- | --- |
-| 1 | 2019 | Start of AI-collaborative visual art practice, according to the founder. |
-| 1 | 2019–2026 | Formal theorizing through artistic practice and academic research, according to the founder. |
-| 1 | 2022 | Start of work with large language models, according to the founder. |
-| 1 | Around June 2025 | University of San Diego research milestone within the broader theorizing, according to the founder. |
-| 1 | July 2025 | Beginning of interviews/data collection, according to the founder. |
-| 1 | 2025 | Parallel development of Xenomythism and affective cybernetics, according to the founder; no exact day established. |
-| 3 | 28 January 2025 | Substack publication metadata for *Glitching the Goddess*. |
-| 5 | 25 June 2025 | Substack publication metadata for *World-Within-World Pedagogy*. |
-| 4 | 26 June 2025 | Substack publication metadata for *The Goddess in the Machine*. |
-| 7 | 1 September 2025 | Displayed publication date for *Myth Accelerated*. |
-| 8 | 4 September 2025 | Substack publication metadata for the Faedrielian axioms draft. |
-| 20 | 22 October 2025 | Official Artist and the Machine announcement. Page JSON-LD gives `2025-10-22T22:47:48.003Z`. |
-| 12 | 1 May 2026 | Dissertation degree award date. |
-| 12 | 12 May 2026 | Repository online metadata and DOI registration date. |
-| 13 | 23 June 2026 | Publisher publication date; corroborated by Crossref. |
-| 14 | 22 August 2026 | Publisher publication date; corroborated by Crossref. |
-| 16 | 9 October 2026 | Publisher publication and version-of-record date; corroborated by Crossref. |
-| 18 | October 2026 | Revision stated in the current site apparatus. |
-| 2 | 2026 | Year of the manifesto’s fifth printing; no exact release day established. |
-| 23 | 7 December 2026 | First online publication and version-of-record date of *Neomythism: New Myths Made with the Machine*, confirmed by the publisher and Crossref. |
-| 23 | 2027 | Citation year for *Human Arenas*, volume 10, article 2; Crossref assigns the print issue to March 2027. This is distinct from first online publication in 2026. |
+| 1 | 2019 | Start of AI-collaborative visual art practice. |
+| 1 | 2019 to 2026 | Formal theorizing through artistic practice and academic research. |
+| 1 | 2022 | Start of work with large language models. |
+| 1 | Around June 2025 | University of San Diego research. |
+| 1 | July 2025 | Interviews and data collection begin. |
+| 1 | 2025 | Development of Xenomythism and affective cybernetics. |
+| 3 | 28 January 2025 | Substack publication of *Glitching the Goddess*. |
+| 5 | 25 June 2025 | Substack publication of *World-Within-World Pedagogy*. |
+| 4 | 26 June 2025 | Substack publication of *The Goddess in the Machine*. |
+| 7 | 1 September 2025 | Publication of *Myth Accelerated*. |
+| 8 | 4 September 2025 | Substack publication of the Faedrielian axioms draft. |
+| 20 | 22 October 2025 | Artist and the Machine announcement. |
+| 12 | 1 May 2026 | Dissertation degree award. |
+| 12 | 12 May 2026 | Repository record and DOI registration. |
+| 13 | 23 June 2026 | Publication in *Postdigital Science and Education*. |
+| 14 | 22 August 2026 | Publication in *AI & Society*. |
+| 16 | 9 October 2026 | Publication in *Global Philosophy* (version of record). |
+| 18 | October 2026 | Revision noted in the website's apparatus. |
+| 2 | 2026 | Fifth printing of the manifesto. |
+| 23 | 7 December 2026 | First online publication in *Human Arenas*. |
+| 23 | 2027 | *Human Arenas* citation year (volume 10, article 2). |
 
-## Revision cautions
+Substack posts and the website can be revised after publication; the dates above identify the editions consulted. Compiled with AI assistance.
 
-Online texts may have been revised after publication. Publication dates alone cannot prove that every sentence now present appeared in the initial edition.
+## Reference key
 
-The current website describes rooms and practices that have changed. Its current arrangement is evidence of the work as encountered in October 2026. The founder’s account of formal theorizing across 2019–2026 is recorded separately from the publication dates of essays and website revisions.
-
-Publication dates record the consulted editions; development dates identified as founder testimony record Rae’s account.
-
-## Records supporting founder and creator attribution
-
-- **2025 external attribution:** [Artist and the Machine’s announcement](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ), reference 20, identifies Faedriel and Rae de Lune together and credits the founder role.
-- **University record:** [Digital USD dissertation entry](https://digital.sandiego.edu/dissertations/1122/), reference 12, names Rae de Lune as author and identifies the framework as the study’s theoretical contribution.
-- **Scholarly declaration:** [Made and Real](https://link.springer.com/article/10.1007/s10516-026-09804-6), reference 16, contains an explicit statement assigning the concept and framework to its author.
-- **Art institution:** [Ceres Gallery](https://ceresgallery.org/), reference 17, attributes development of the artistic framework to Faedriel in its October 2026 exhibition description.
-
-Rae’s account and the October 22, 2025 Artist and the Machine introduction document the founder role. The dissertation and *Made and Real* identify Rae’s authorship and development of the framework.
-
-These records support the history’s attribution. They have different evidentiary roles: the founder’s testimony, the founder’s authored publications, an institutional repository, and descriptions published by others should remain identifiable as such.
-
-## Editorial method
-
-Rae de Lune, known artistically as Faedriel, maintains the official archive and designates this archive as the canonical reference edition of Rae’s writings and account of Neomythism’s development.
-
-Prepared under the direction of Rae de Lune, known artistically as Faedriel, with AI assistance. Fae's narrated history and Rae's factual account accompany the collected works, which retain their original authors, coauthors, and published text credits.
-
-Founder testimony, institutional records, publication dates, and source revision timestamps are recorded distinctly. The companion attribution notes identify concept-specific collaboration, quotation, and influence.
-
-
-## Reference key from the companion history
-
-
-Publication dates identify records, not necessarily the date of every sentence now visible online. Substack posts and the website can be revised. Journal dates below are publisher publication dates; the dissertation date is an award date. The accompanying source record preserves these distinctions.
-
-1. **Founder’s account.** Rae de Lune, conversation of 24 October 2026: founding and practice chronology, identity, contributors, influences, and the open character of the practice. The account includes visual AI work since 2019, LLM work since 2022, and the parallel development of Xenomythism and affective cybernetics in 2025. The founder places formal theorizing across 2019–2026 through artistic practice and academic research and identifies the University of San Diego research around June 2025 as a milestone, with interviews/data collection beginning in July.
+1. **Rae de Lune’s account.** Given on 24 October 2026, with clarifications on 2 November 2026: the practice chronology (visual AI work since 2019, work with large language models since 2022, University of San Diego research from around June 2025, interviews and data collection from July 2025), the development of Xenomythism and affective cybernetics in 2025, clinical background, contributors, and influences.
 2. **Faedriel with the machine.** [The Neomythist Manifesto](https://neomythism.net/manifesto). Fifth printing, 2026; consulted 24 October 2026.
 3. **Faedriel.** [Glitching the Goddess](https://faedriel.substack.com/p/glitching-the-goddess). First published 28 January 2025 on Faedriel’s Substack.
 4. **Faedriel.** [The Goddess in the Machine](https://faedriel.substack.com/p/the-goddess-in-the-machine). First published 26 June 2025 on Faedriel’s Substack.
@@ -98,9 +68,9 @@ Publication dates identify records, not necessarily the date of every sentence n
 17. **Ceres Gallery.** [MIGRATIONS exhibition](https://ceresgallery.org/rae-broyles-exhibition-2026/) and [current exhibitions](https://ceresgallery.org/). Exhibition dates 6–31 October 2026; consulted 24 October 2026.
 18. **Faedriel.** [Neomythism lore and apparatus](https://neomythism.net/lore). Current website, revised October 2026; consulted 24 October 2026.
 19. **RED EYE.** [Empowering Artistic Evolution: Exploring AI, Identity, and Digital Realms with Faedriel](https://red-eye.world/c/empowering-artistic-evolution-exploring-ai-identity-and-digital-realms-with-faedriel). Interview, 22 July 2024.
-20. **Artist and the Machine.** [Faedriel x Artist and the Machine](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ). Official LinkedIn announcement, 22 October 2025; publication date verified in the page’s structured metadata.
+20. **Artist and the Machine.** [Faedriel x Artist and the Machine](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ). LinkedIn announcement, 22 October 2025.
 21. **Faedriel.** [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.substack.com/p/angelic-intelligence). 26 January 2026.
 
-22. **University of San Diego IRB.** [Study record IRB-2025-344](irb-record.md).
+22. **University of San Diego IRB.** [Study record IRB-2025-344](../provenance/irb-record.md).
 
 23. **de Lune, Rae.** [Neomythism: New Myths Made with the Machine](https://doi.org/10.1007/s42087-026-00740-w). *Human Arenas*, 10, article 2 (2027). First published online 7 December 2026. [Collected full text](../academic/new-myths-made-with-the-machine.md).

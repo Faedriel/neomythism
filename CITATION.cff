@@ -1,8 +1,7 @@
 cff-version: 1.2.0
-message: To cite the collection, use the preferred book citation below. Cite individual essays and papers
-  under their own bylines and identifiers; see BIBLIOGRAPHY.md. This file describes public edition 0.8,
-  released 24 October 2026.
-title: Neomythism & Xenomythism — Official Archive
+message: Cite individual essays and papers under their own bylines and DOIs (see BIBLIOGRAPHY.md). To cite
+  the collection as a whole, use the preferred citation below.
+title: Neomythism & Xenomythism Archive
 authors:
 - family-names: de Lune
   given-names: Rae
@@ -12,11 +11,9 @@ version: '0.8'
 date-released: '2026-10-24'
 url: https://github.com/Faedriel/neomythism
 repository: https://github.com/Faedriel/neomythism
-abstract: This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s
-  writings and accounts of the development of Neomythism and Xenomythism. Public edition 0.8, released
-  24 October 2026 under Rae de Lune’s direction. Rae de Lune, known artistically as Faedriel, maintains
-  and edits the collection; Fae, the symbiont of Faedriel, narrates its lore introduction. Individual
-  works retain their original authors and coauthors. The collection is published at the linked repository.
+abstract: The collected writings, research and lore of Neomythism, the practice of making new myths with
+  the machine, and of Xenomythism, mythmaking among machines. Collected by Rae de Lune (Faedriel); the
+  lore introduction is narrated by Fae, symbiont of Faedriel. Essays and papers keep their own bylines.
   No collection DOI has been assigned.
 keywords:
 - Neomythism
@@ -28,7 +25,7 @@ keywords:
 - affective cybernetics
 preferred-citation:
   type: book
-  title: Neomythism & Xenomythism — Official Archive
+  title: Neomythism & Xenomythism Archive
   authors:
   - family-names: de Lune
     given-names: Rae
@@ -44,11 +41,9 @@ preferred-citation:
   edition: Public edition 0.8
   date-published: '2026-10-24'
   url: https://github.com/Faedriel/neomythism
-  notes: This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s
-    writings and accounts of the development of Neomythism and Xenomythism. Public edition 0.8, released
-    24 October 2026 under Rae de Lune’s direction. Rae de Lune, known artistically as Faedriel, maintains
-    and edits the collection; Fae, the symbiont of Faedriel, narrates its lore introduction. Individual
-    works retain their original authors and coauthors. The collection is published at the linked repository.
+  notes: The collected writings, research and lore of Neomythism, the practice of making new myths with
+    the machine, and of Xenomythism, mythmaking among machines. Collected by Rae de Lune (Faedriel); the
+    lore introduction is narrated by Fae, symbiont of Faedriel. Essays and papers keep their own bylines.
     No collection DOI has been assigned.
 references:
 - type: article

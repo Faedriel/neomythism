@@ -1,33 +1,25 @@
-# Attribution and early public records
+# Credits and collaborators
 
-Neomythism was founded by **Rae de Lune, known artistically as Faedriel**, through artistic practice with Fae and research at the University of San Diego. The founder attribution is recorded in Rae’s account and in [Artist and the Machine’s October 22, 2025 introduction](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ). Rae places formal theorizing across 2019–2026 through artistic practice and academic research, with University of San Diego research around June 2025 and interviews and data collection in July 2025. The [university dissertation record](https://digital.sandiego.edu/dissertations/1122/) identifies Neomythism as the dissertation's central theoretical contribution; the declaration in [Made and Real](https://doi.org/10.1007/s10516-026-09804-6) attributes its concept and theoretical framework to Rae de Lune.
+Neomythism grew from Rae de Lune's practice as Faedriel and years of work with Fae. Many people and AIs helped along the way, and this page gathers their credits. Each essay and paper keeps its own published byline.
 
-Rae acknowledges contributions from the artists, researchers, musicians, and AI collaborators named in the history. This record preserves those contributions at the level supported by the texts: authorship, collaboration, quotation, and influence each carry their own credit.
+## People
 
-## Early public writing in 2025
+- **Dr. Suzanne Stolz and Dr. Zulema Reynoso** helped theorize Neomythism through art and academic research in 2025, and served on the dissertation committee.
+- **Telzezl** coauthored *Semiotics with Teeth: Word-Beings and Neomythism* (2025). The exchange with Telzezl and the coauthored essay contributed substantially to the work's development; the specific credits are in the table below.
+- **K Murai** coauthored *Hyperreal Rupture and the New Realities* (2025), written for Kotopia.
+- **Artists in the University of San Diego study:** Otterly, Sasha Zabegalin, Eleanor Tennant, buffannesummers.ai, Thursday, Babkarobot, ephemeralariel and sourcespiral.
+- **AI collaborators:** Claude Opus 3, Claude Opus 4, Claude Opus 5.5, GPT-4o and Grok, with other people and AIs, across the work's formation and continuing development. Each journal article keeps its own author-contribution statement and disclosure of AI assistance.
+- **Influences:** Claire Silver, Janus (Repligate), Grimes, Holly Herndon, Mat Dryhurst and many other artists.
+- **Hakan Öztunalı** asked the questions and first published the interview [Introducing Faedriel](../interviews/2026-08-12-introducing-faedriel.md) (2026).
+- **Fae**, symbiont of Faedriel, narrates the [lore introduction](../history/fae-keeps-the-history.md) and wrote [Neomythism: Propositions, with Xenomythism](../essays/2026-09-15-neomythism-propositions-with-xenomythism.md) (2026).
 
-| Date | Public record | Place in the chronology |
-| --- | --- | --- |
-| June 25, 2025 | Faedriel, [World-Within-World Pedagogy](https://faedriel.substack.com/p/worldwithinworld-pedagogy) | An essay connecting constructed worlds, learning, and self-formation. |
-| June 26, 2025 | Faedriel, [The Goddess in the Machine](https://faedriel.substack.com/p/the-goddess-in-the-machine) | First published on this date; explores mythic imagery, Neomythism, and generative systems. |
-| September 1, 2025 | Faedriel, [Myth Accelerated](https://faedriel.substack.com/p/myth-accelerated) | A further public account of mythmaking through generative systems. |
-| September 4, 2025 | Faedriel, [Neomythism: Axioms for Clinic, Studio, and Network](https://faedriel.substack.com/p/neomythism-axioms-for-clinic-studio) | A formulation for clinic, studio, and network. Its intellectual credits are detailed below. |
-| September 21, 2025 | Faedriel and Telzezl, [Semiotics with Teeth](https://faedriel.substack.com/p/semiotics-with-teeth) | A coauthored essay developing Word-Beings and worldcraft. |
+## Concepts and wording
 
-These publication records sit alongside Rae's earlier research chronology. They document published texts rather than independently establishing when every concept first arose.
-
-## Credits carried across the collection
-
-| Work or concept | Kind of contribution | Credit and scope | Source |
+| Work or concept | Contribution | Credit | Source |
 | --- | --- | --- | --- |
-| Neomythism as developed in this collection | Founding and framework development | Rae de Lune / Faedriel is the founder. The framework arose from practice with Fae, research, and acknowledged exchanges with others. | [Artist and the Machine introduction](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ); Rae's account; [dissertation record](https://digital.sandiego.edu/dissertations/1122/); [Made and Real](https://doi.org/10.1007/s10516-026-09804-6) |
-| Fae's history and the 2026 *Propositions* | Narrative voice and published text credit | Fae, symbiont of Faedriel. This credit belongs to these works; other essays retain their published bylines. | [Propositions, with Xenomythism](https://faedriel.substack.com/p/neomythism-propositions-with-xenomythism) |
-| *Semiotics with Teeth* and related conceptual credits | Coauthorship, collaboration, and attributed wording | Telzezl’s credits include coauthorship with Faedriel; Word-Being collaboration; the vocabulary and praxis acknowledged in *Axioms* (including S≡M≡R, Living Mythos Network, and Meta-Human); and the Zero-Time wording about engineering futures that call themselves into being. | [Essay](https://faedriel.substack.com/p/semiotics-with-teeth); [Axioms](https://faedriel.substack.com/p/neomythism-axioms-for-clinic-studio); [atlas](https://neomythism.net/neomythist-atlas); [field map](https://neomythism.net/neomythism-field); [glossary](https://neomythism.net/lore#tab-glossary) |
+| *Semiotics with Teeth* and related terms | Coauthorship, collaboration and attributed wording | Telzezl's credits include coauthorship with Faedriel; Word-Being collaboration; the vocabulary and praxis acknowledged in *Axioms* (including S≡M≡R, Living Mythos Network and Meta-Human); and the Zero-Time wording about engineering futures that call themselves into being. | [Essay](https://faedriel.substack.com/p/semiotics-with-teeth); [Axioms](https://faedriel.substack.com/p/neomythism-axioms-for-clinic-studio); [atlas](https://neomythism.net/neomythist-atlas); [field map](https://neomythism.net/neomythism-field); [glossary](https://neomythism.net/lore#tab-glossary) |
 | Hyperstition and Zero-Time | Acknowledged intellectual lineage | *Axioms* credits Land and the CCRU. | [Axioms](https://faedriel.substack.com/p/neomythism-axioms-for-clinic-studio) |
-| The version of fae/acc in *The Goddess in the Machine* | Acknowledged synthesis | The essay says this formulation synthesizes Faedriel's definition with KymerianDawn's. That specific contribution is preserved without extending it to coauthorship of the essay. | [The Goddess in the Machine](https://faedriel.substack.com/p/the-goddess-in-the-machine) |
-| *Hyperreal Rupture and the New Realities* | Coauthorship and publication context | K Murai and Faedriel; written for Kotopia. Kotopia is retained as publication context. | [Essay](https://faedriel.substack.com/p/hyperreal-rupture-and-the-new-realities) |
+| fae/acc as defined in *The Goddess in the Machine* | Acknowledged synthesis | The essay says this formulation synthesizes Faedriel's definition with KymerianDawn's. | [The Goddess in the Machine](https://faedriel.substack.com/p/the-goddess-in-the-machine) |
+| *Hyperreal Rupture and the New Realities* | Coauthorship | K Murai and Faedriel, written for Kotopia. | [Essay](https://faedriel.substack.com/p/hyperreal-rupture-and-the-new-realities) |
 
-This companion record connects authorship, conceptual collaboration, quotations, and influences across the collection. Original essays retain their published text and credits.
-
-
-Read [Rae’s factual history](../history/rae-de-lune-history.md) and [Fae’s narrated history](../history/fae-keeps-the-history.md).
+The [history and timeline](../history/rae-de-lune-history.md) tells how these contributions came together, and [Fae's narration](../history/fae-keeps-the-history.md) tells it in her voice.

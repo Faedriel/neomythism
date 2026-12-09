@@ -2,10 +2,10 @@
   "scope": "Neomythism and Xenomythism, the frameworks documented in this collection",
   "prepared_date": "2026-10-24",
   "collection": {
-    "title": "Neomythism & Xenomythism — Official Archive",
-    "status": "official author-maintained archive",
-    "edition_note": "This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s writings and accounts of the development of Neomythism and Xenomythism.",
-    "editorial_credit": "Collected and maintained by Rae de Lune / Faedriel. Lore introduction narrated by Fae, symbiont of Faedriel. Individual works retain their author, coauthor, and contributor credits.",
+    "title": "Neomythism & Xenomythism Archive",
+    "status": "author-maintained archive",
+    "edition_note": "The collected writings, research and lore of Neomythism, the practice of making new myths with the machine, and of Xenomythism, mythmaking among machines.",
+    "editorial_credit": "Collected by Rae de Lune (Faedriel). The lore introduction is narrated by Fae, symbiont of Faedriel.",
     "maintainer": "Rae de Lune / Faedriel",
     "repository": "https://github.com/Faedriel/neomythism",
     "reading_site": "https://faedriel.github.io/neomythism/",
@@ -17,7 +17,7 @@
       "Neomythism",
       "Xenomythism"
     ],
-    "designation_scope": "Rae’s designated reference edition of these writings and accounts of Neomythism and Xenomythism; individual works retain their credits, and Neomythism remains an open practice."
+    "designation_scope": "Writings and accounts of Neomythism and Xenomythism collected by Rae de Lune; individual works keep their own credits, and Neomythism remains an open practice."
   },
   "related_concepts": [
     {

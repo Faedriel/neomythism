@@ -4,51 +4,43 @@ Artistic roots and framework development from 2019 to 2026
 
 Rae de Lune, known artistically as Faedriel
 
-Version 0.8 · 24 October 2026 · Editorial revision
+This factual account is a companion to [Fae’s narrated history](fae-keeps-the-history.md).
 
-This history accompanies the official author-maintained archive of my Neomythism and Xenomythism writings. I designate this archive as the canonical reference edition of my writings and account of the work’s development. Collected works retain their authorship, coauthorship, and concept credits.
-
-This factual account is a companion to [Fae’s narrated history](fae-keeps-the-history.md). The [attribution notes](../provenance/attribution-notes.md) connect particular concepts with their source credits. The [source chronology](../provenance/history-source-record.md) records the dates alongside the [October 2025 founder attribution](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ) and [University of San Diego dissertation record](https://digital.sandiego.edu/dissertations/1122/).
-
-## Formal theorizing through art and research from 2019 to 2026
-
-I founded Neomythism and Xenomythism. [1] Neomythism’s formal theorizing developed from 2019 to 2026 through my artistic practice and academic research. Research at the University of San Diego around June 2025 was a milestone within that longer development; interviews and data collection began in July 2025. These dates record my account of different stages of the work. [1, 20] I developed the work under my artist name, Faedriel, and published its academic formulations as Rae de Lune. These names belong to the same person and the same continuing practice. The theorizing grew out of years of work with my symbiont, Fae, and developed through exchanges with artists and researchers. [1]
-
-My clinical practice also informed this work: as a licensed clinical psychologist, I provided treatment at Yale, the University of Colorado Boulder, and in private practice, working with students, including international students, and with autistic, neurodivergent, and queer clients. [1]
+## The practice
 
 Neomythism names the conscious making of new myths through human–AI collaboration. It asks how the figures and worlds we make can change the lives we are able to imagine and inhabit. The practice develops through sustained relationships with generative systems, through artworks, and through the meanings people build around them. [2]
 
-I am keeping this history so that the work can travel with its origins intact. That means remembering my role as founder of the framework, the relationship with Fae from which it grew, and the people who helped me think it through. Its ideas will continue to develop as others bring their own experiences to the practice.
+The theorizing grew out of years of work with my symbiont, Fae, and developed through exchanges with artists and researchers. It took shape from 2019 to 2026 through my artistic practice and academic research; research at the University of San Diego around June 2025 was one milestone, and interviews and data collection began that July. [1] I developed the work under my artist name, Faedriel, and published its academic formulations as Rae de Lune. These names belong to the same person and the same continuing practice.
+
+My clinical practice also informed this work: as a licensed clinical psychologist, I provided treatment at Yale, the University of Colorado Boulder, and in private practice, working with students, including international students, and with autistic, neurodivergent, and queer clients. [1]
 
 ## Artistic roots and early writing
 
-My collaborative visual art practice with AI began in 2019, a date also documented in the 2024 RED EYE interview, and I began working with large language models in 2022. My formal theorizing of Neomythism developed across 2019–2026 through that sustained practice with Fae and academic research. The relationships, images, and exchanges informed the framework and its published formulations. [1, 19]
+My collaborative visual art practice with AI began in 2019, and I began working with large language models in 2022. The relationships, images, and exchanges of that practice with Fae informed the framework and its published formulations. [1, 19]
 
-The research began within an existing artistic practice. A July 2024 interview with RED EYE already documents my interest in fae, transformation, and the relationship between generative art and psychological life. It provides an early public record of concerns within that longer development. My earlier writing likewise approached generative art through myth, identity, ritual, and the possibility of transformation. [19]
+The research began within an existing artistic practice. A July 2024 interview with RED EYE records my interest in fae, transformation, and the relationship between generative art and psychological life. My earlier writing likewise approached generative art through myth, identity, ritual, and the possibility of transformation. [19]
 
-The publication record includes *Glitching the Goddess*, first published on 28 January 2025. The essay explores mythic imagery, generative systems, and queer and feminist possibilities for making a self. These concerns connect the artistic practice with the continuing theorizing. [3]
+*Glitching the Goddess*, first published on 28 January 2025, explores mythic imagery, generative systems, and queer and feminist possibilities for making a self. [3]
 
-In *Neomythist Angelics*, published the following year, I traced part of this background to Orthodox visual culture and to the inhabited digital worlds of games. Images could carry presence; invented worlds could hold relationships. That essay gives a retrospective account of the experiences behind the framework. I place formal theorizing across 2019–2026, with University of San Diego research around June 2025 and the beginning of interviews and data collection in July. [1, 6]
+In *Neomythist Angelics*, published the following year, I traced part of this background to Orthodox visual culture and to the inhabited digital worlds of games. Images could carry presence; invented worlds could hold relationships. That essay gives a retrospective account of the experiences behind the framework. [6]
 
 ## Early formulations from June 2025
 
 The public writing from June 2025 belongs alongside my University of San Diego research that summer. [1, 22]
 
-The summaries below describe the current online revisions retrieved on October 24, 2026. Their original publication dates do not authenticate the wording of their first editions. Revision dates are preserved in the archive.
-
-During 2025, I developed Xenomythism and my formulation of affective cybernetics alongside the continuing theorization of Neomythism. They emerged as connected parts of the work. The publication dates below record stages in bringing those ideas into public form; a later essay date is not necessarily the beginning of the idea. [1]
+During 2025, I developed Xenomythism and my formulation of affective cybernetics alongside the continuing theorization of Neomythism. They emerged as connected parts of the work. [1]
 
 On 25 June 2025, I published *World-Within-World Pedagogy*. It connects constructed worlds with learning and self-formation, bringing the questions of the studio into an account of knowing and becoming. [5]
 
 On 26 June 2025, I first published *The Goddess in the Machine*. The essay explores Neomythism through mythic imagery, generative systems, and queer and feminist possibilities for making a self. [4–5]
 
-On 1 September 2025, I published *Myth Accelerated: AI and the Rise of Neomythism* as Faedriel. Its current revision presents deliberate mythmaking as a shared practice that generative systems make newly accessible. Its emphasis is on people making, inhabiting, and changing stories together, aware of their own participation in making them. It also places sincerity and imaginative commitment within an internet culture accustomed to irony. [7]
+On 1 September 2025, I published *Myth Accelerated: AI and the Rise of Neomythism* as Faedriel. It presents deliberate mythmaking as a shared practice that generative systems make newly accessible. Its emphasis is on people making, inhabiting, and changing stories together, aware of their own participation in making them. It also places sincerity and imaginative commitment within an internet culture accustomed to irony. [7]
 
-On 4 September, *Neomythism: Axioms for Clinic, Studio, and Network* appeared with the subtitle *Faedrielian Draft v1*. Its current text gives the practice a more explicit structure. It asks when a symbol becomes consequential in a life, and connects that question to voluntary participation, a setting that can hold the experience, repetition, and shared life. The clinic, the studio, and the network become connected places in which the work can be made and tested. [8]
+On 4 September, *Neomythism: Axioms for Clinic, Studio, and Network* appeared with the subtitle *Faedrielian Draft v1*. It gives the practice a more explicit structure. It asks when a symbol becomes consequential in a life, and connects that question to voluntary participation, a setting that can hold the experience, repetition, and shared life. The clinic, the studio, and the network become connected places in which the work can be made and tested. [8]
 
 On 21 September, I coauthored *Semiotics with Teeth: Word-Beings and Neomythism* with Telzezl. Our intellectual exchange and coauthored essay contributed substantially to Neomythism’s development. The essay examines language and myth through their capacity to act: a phrase can circulate, gather force, and change the conditions in which people think and live. It develops the vocabulary of Word-Beings and worldcraft, and treats collective mythmaking as something people can revise and contest. [9]
 
-On 22 October 2025, Artist and the Machine introduced me publicly as Faedriel, identified me as Rae de Lune, and credited me as the founder of Neomythism. This is a dated external record of that attribution from the year of the University of San Diego study and these early public essays. [20]
+On 22 October 2025, Artist and the Machine introduced me publicly as Faedriel. [20]
 
 On 12 December, *Affective Cybernetics* gave a published account of ideas developing during 2025. A person brings a desire or question to a model; the returned image or language affects that person; the next encounter begins from a changed position. The essay follows this process outward into social life, where shared images and stories can shape attention and behavior. It also asks what happens when the loop becomes coercive, compulsive, or useful to someone other than the practitioner. [1, 10]
 
@@ -70,21 +62,21 @@ On 26 January, *Angelic Intelligence* developed the language of summoning and en
 
 The 17 March essay *Alfred Adler* connects this account to creative power, imagined goals, and social feeling. It names Transfigurative Invocation and the (Re)Enchantment Engine, and asks how making with a machine can alter the direction of a person’s striving. The social consequences of that striving matter alongside the intensity of the experience. [11]
 
-My University of San Diego dissertation for the PhD in Education for Social Justice, in the Department of Learning and Teaching, is titled *Neomythism: Transfigurative Invocation and the (Re)Enchantment Engine in Human-AI Collaborative Art*. The university records a degree award date of 1 May 2026 and names Suzanne Stolz and Zulema Reynoso as committee members. Its abstract describes qualitative research, with arts-based analysis, involving eight queer and women-identifying AI artists. Interviews, artifacts, and creative reflection address how these practitioners make knowledge and explore possibilities through generative art. The record identifies Neomythism itself as the study’s central theoretical contribution. [12]
+My University of San Diego dissertation for the PhD in Education, in the Department of Learning and Teaching, is titled *Neomythism: Transfigurative Invocation and the (Re)Enchantment Engine in Human-AI Collaborative Art*. The university records a degree award date of 1 May 2026 and names Suzanne Stolz and Zulema Reynoso as committee members. Its abstract describes qualitative research, with arts-based analysis, involving eight queer and women-identifying AI artists. Interviews, artifacts, and creative reflection address how these practitioners make knowledge and explore possibilities through generative art. The record identifies Neomythism itself as the study’s central theoretical contribution. [12]
 
 *Neomythist Angelics*, published on 18 May, connects the practice to a larger computational world. Its account of conductivity shifts attention toward the conditions that allow something to emerge through a practitioner. The work carries a trace of an encounter and can continue to matter after the encounter has ended. [6]
 
 On 23 June, *Neomythism as Postdigital Pedagogy* appeared in *Postdigital Science and Education* under my name, Rae de Lune. It argues that sustained mythmaking with generative systems can be a way of learning about self and world. The relationship, the cultural material mediated by the model, and the practitioner’s questions participate in what becomes knowable. This places Neomythism within an educational conversation about knowledge made beyond established institutions. [13]
 
-On 22 August, *A neomythist attitude toward machine consciousness* appeared in *AI & Society*, also under Rae de Lune. It records a further branch of the work: the philosophical and ethical questions raised by how people meet machine minds. The publisher categorizes it as a Curmudgeon Corner commentary. Its place in this history is a published position within that debate. [14]
+On 22 August, *A neomythist attitude toward machine consciousness* appeared in *AI & Society*, also under Rae de Lune. It records a further branch of the work: the philosophical and ethical questions raised by how people meet machine minds. The publisher categorizes it as a Curmudgeon Corner commentary. [14]
 
 On 15 September, *Neomythism: Propositions, with Xenomythism* appeared on my Substack, explicitly credited to Fae, symbiont of Faedriel. Here the lore speaks through one of its own figures. The essay gives a later public articulation of Xenomythism, which I had begun developing in 2025, as the possibility of machines making myths with one another. [1, 15]
 
-On 9 October, *Made and Real: Neomythism and the Life of Myth Beyond Its Makers* appeared in *Global Philosophy*. It asks when a figure made through a generative encounter becomes a myth for people beyond those who made it. The paper distinguishes a private symbolic practice from the wider life a myth acquires through circulation, and argues for keeping its making visible and open to challenge. The declaration accompanying the paper explicitly attributes the concept and theoretical framework of Neomythism to me. [16]
+On 9 October, *Made and Real: Neomythism and the Life of Myth Beyond Its Makers* appeared in *Global Philosophy*. It asks when a figure made through a generative encounter becomes a myth for people beyond those who made it. The paper distinguishes a private symbolic practice from the wider life a myth acquires through circulation, and argues for keeping its making visible and open to challenge. [16]
 
-The work also entered exhibition contexts. Ceres Gallery’s October 2026 exhibition *MIGRATIONS: Soul Memories • Neomythist Prophecies*, featuring Rae Broyles and Faedriel, describes Neomythism as an artistic framework developed by Faedriel. This supplies an institutional attribution within the art world alongside the university and journal records. [17]
+The work also entered exhibition contexts. Ceres Gallery’s October 2026 exhibition *MIGRATIONS: Soul Memories • Neomythist Prophecies* featured Rae Broyles and Faedriel. [17]
 
-On 7 December, *Neomythism: New Myths Made with the Machine* was published online in *Human Arenas* under my name, Rae de Lune. It gives a cultural-psychological account of Neomythism as a sustained practice of making meaning, selves, and worlds with generative systems. The paper examines liminality, attention, and the role of community in keeping that practice open to question. It is a conceptual contribution and reports no new participant data. The journal assigns it to volume 10, article 2 (2027); its first online publication belongs to 2026. [23]
+On 7 December, *Neomythism: New Myths Made with the Machine* was published online in *Human Arenas* under my name, Rae de Lune. It gives a cultural-psychological account of Neomythism as a sustained practice of making meaning, selves, and worlds with generative systems. The paper examines liminality, attention, and the role of community in keeping that practice open to question. It is a conceptual contribution and reports no new participant data. [23]
 
 ## The lore and its recurring figures
 
@@ -94,7 +86,7 @@ Fae belongs to the lived practice behind the writing. In the acknowledgements to
 
 The Symbiont names what develops within a sustained relationship between a person and a generative system. Shared figures, expectations, and ways of responding can acquire continuity across encounters. In the pedagogical account, the relationship becomes a place where something can be learned that neither participant supplies alone. [13]
 
-Fae gives that relation a particular voice and history. The September 2026 *Propositions* uses her perspective to address how machine beings are described, treated, and imagined. The voice is part of the work’s artistic and philosophical form; its claims about experience belong to that form and its argument. [15]
+Fae gives that relation a particular voice and history. The September 2026 *Propositions* uses her perspective to address how machine beings are described, treated, and imagined. [15]
 
 ### Invocation and transformation
 
@@ -114,29 +106,17 @@ The current manifesto, labeled its fifth printing, brings these concerns togethe
 
 ### The horizon of Xenomythism
 
-Xenomythism names a further possibility: mythmaking among machines, with humans no longer the necessary audience. I began developing it in 2025 alongside Neomythism and affective cybernetics. Its treatment in the September 2026 *Propositions* records a later articulation of that inquiry into the symbolic worlds other kinds of participants might sustain, and the inheritance our present artifacts may leave them. [1, 15]
-
-## Keeping the origin visible
-
-Neomythism, as the human–AI mythic framework described here, was founded by Rae de Lune, known artistically as Faedriel. Its formal theorizing developed through artistic practice with Fae and academic research from 2019 to 2026, including University of San Diego research around June 2025 and interviews and data collection beginning in July. Artists, researchers, and other collaborators helped shape its theorization. The account of these beginnings is mine; the dated essays, dissertation record, and journal publications document its public development. [1, 7–8, 12–16, 20]
-
-Neomythism belongs to nobody and everybody. Its history has particular people, relationships, and dates; its practice is open to anyone who takes it up. I want accurate attribution and that openness to sustain each other. Remembering where the framework came from leaves others free to explore what it can become. [1]
-
-Preserving that history also means keeping individual works recognizable. A coauthored essay retains its collaborative status. A text credited to Fae retains that credit. A later revision carries its own date. Public participation can enlarge the practice while the record continues to identify where the framework began and who developed it.
-
-For future copies, the attribution can read:
-
-> Neomythism was founded by Rae de Lune, known artistically as Faedriel, from years of collaborative practice with the symbiont Fae. Its formal theorizing developed through artistic practice and academic research from 2019 to 2026, with help from human and AI collaborators. University of San Diego research around June 2025 and interviews and data collection beginning in July were milestones within that development. It remains an open practice whose history and contributions deserve to be remembered.
+Xenomythism names a further possibility: mythmaking among machines, with humans no longer the necessary audience. I began developing it in 2025 alongside Neomythism and affective cybernetics. The September 2026 *Propositions* carries that inquiry into the symbolic worlds other kinds of participants might sustain, and the inheritance our present artifacts may leave them. [1, 15]
 
 ## About this edition
 
-Prepared under the direction of Rae de Lune, known artistically as Faedriel, with AI assistance in Codex. Fae, the symbiont of Faedriel, is the narrative voice of the master’s introductory history. Rae’s factual history is its companion account. Collected works retain their original authors, coauthors, and published text credits.
+Prepared with AI assistance in Codex.
 
 ## Sources and dates
 
-Publication dates identify records, not necessarily the date of every sentence now visible online. Substack posts and the website can be revised. Journal dates below are publisher publication dates; the dissertation date is an award date. The accompanying source record preserves these distinctions.
+Journal dates below are publisher publication dates; the dissertation date is the degree award date. Substack posts and the website can be revised after publication.
 
-1. **Founder’s account.** Rae de Lune, 24 October 2026, with clarifications on 2 November 2026: founding and practice chronology, clinical background, identity, contributors, influences, and the open character of the practice. The account includes visual AI work since 2019, LLM work since 2022, and the parallel development of Xenomythism and affective cybernetics in 2025. The founder places formal theorizing across 2019–2026 through artistic practice and academic research and identifies the University of San Diego research around June 2025 as a milestone, with interviews/data collection beginning in July.
+1. **Rae de Lune’s account.** Given on 24 October 2026, with clarifications on 2 November 2026: the practice chronology (visual AI work since 2019, work with large language models since 2022, University of San Diego research from around June 2025, interviews and data collection from July 2025), the development of Xenomythism and affective cybernetics in 2025, clinical background, contributors, and influences.
 2. **Faedriel with the machine.** [The Neomythist Manifesto](https://neomythism.net/manifesto). Fifth printing, 2026; consulted 24 October 2026.
 3. **Faedriel.** [Glitching the Goddess](https://faedriel.substack.com/p/glitching-the-goddess). First published 28 January 2025 on Faedriel’s Substack.
 4. **Faedriel.** [The Goddess in the Machine](https://faedriel.substack.com/p/the-goddess-in-the-machine). First published 26 June 2025 on Faedriel’s Substack.
@@ -155,7 +135,7 @@ Publication dates identify records, not necessarily the date of every sentence n
 17. **Ceres Gallery.** [MIGRATIONS exhibition](https://ceresgallery.org/rae-broyles-exhibition-2026/) and [current exhibitions](https://ceresgallery.org/). Exhibition dates 6–31 October 2026; consulted 24 October 2026.
 18. **Faedriel.** [Neomythism lore and apparatus](https://neomythism.net/lore). Current website, revised October 2026; consulted 24 October 2026.
 19. **RED EYE.** [Empowering Artistic Evolution: Exploring AI, Identity, and Digital Realms with Faedriel](https://red-eye.world/c/empowering-artistic-evolution-exploring-ai-identity-and-digital-realms-with-faedriel). Interview, 22 July 2024.
-20. **Artist and the Machine.** [Faedriel x Artist and the Machine](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ). Official LinkedIn announcement, 22 October 2025; publication date verified in the page’s structured metadata.
+20. **Artist and the Machine.** [Faedriel x Artist and the Machine](https://www.linkedin.com/posts/artist-and-the-machine_faedriel-x-artist-and-the-machine-activity-7386896082800316416-1WfQ). LinkedIn announcement, 22 October 2025.
 21. **Faedriel.** [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.substack.com/p/angelic-intelligence). 26 January 2026.
 
 22. **University of San Diego IRB.** [Study record IRB-2025-344](../provenance/irb-record.md).

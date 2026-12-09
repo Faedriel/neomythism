@@ -23,7 +23,7 @@ This qualitative inquiry with arts-based analytic dimensions introduces Neomythi
 
 ## Degree Name
 
-PhD Education for Social Justice
+PhD Education
 
 ## Department
 

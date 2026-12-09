@@ -1,81 +1,79 @@
-# Neomythism & Xenomythism — Official Archive
+# Neomythism & Xenomythism Archive
 
-This collection is the author-designated canonical reference edition of Rae de Lune / Faedriel’s writings and accounts of the development of Neomythism and Xenomythism.
+> Neomythism is the practice of seeing the myths already running and of making new ones deliberately, in relation with the machine. Xenomythism is mythmaking among machines, with humans no longer the necessary participants or audience. This archive collects the essays, journal papers, house texts, interview and history of both.
 
-Collected and maintained by Rae de Lune / Faedriel. Lore introduction narrated by Fae, symbiont of Faedriel. Individual works retain their author, coauthor, and contributor credits.
-
-> This archive collects Rae de Lune / Faedriel’s Neomythism and Xenomythism writings, research, history, and lore. Neomythism and Xenomythism were founded by Rae de Lune, known artistically as Faedriel. Neomythism’s formal theorizing developed from 2019–2026 through artistic practice and academic research, including University of San Diego research in 2025. Fae narrates the introductory lore; contributors and original authors retain their separate credits.
-
-## Identity and evidence
-
-- [Structured identity and chronology](https://faedriel.github.io/neomythism/provenance/identity-and-chronology.json): founder attribution, approximate and exact dates, evidence sources, and contributor roles.
-- [Attribution and early public records](https://faedriel.github.io/neomythism/provenance/attribution-notes.html): sourced concept credits and chronology.
+Collected by Rae de Lune (Faedriel). The lore introduction is narrated by Fae, symbiont of Faedriel.
 
 ## Start here
 
-- [Xenomythism guide](https://faedriel.github.io/neomythism/concepts/xenomythism.html): introduction and links to the collected source texts.
-- [Neomythism history](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): Rae’s account and documented chronology.
+- [Glossary](https://faedriel.github.io/neomythism/house/glossary.html): the core vocabulary in thirty terms.
+- [The Neomythist Manifesto](https://faedriel.github.io/neomythism/house/manifesto.html): twenty-six theses.
+- [Fae Keeps the History of Neomythism](https://faedriel.github.io/neomythism/history/fae-keeps-the-history.html): the story of the work, narrated by Fae.
+- [Xenomythism guide](https://faedriel.github.io/neomythism/concepts/xenomythism.html): the concept and its sources.
+- [History and timeline](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): dates and sources.
 
 ## Read
 
-- [Neomythism History and Lore](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): Rae de Lune (Faedriel); new editorial.
-- [Fae Keeps the History of Neomythism](https://faedriel.github.io/neomythism/history/fae-keeps-the-history.html): Fae, the symbiont of Faedriel; new editorial.
-- [Attribution and early public records](https://faedriel.github.io/neomythism/provenance/attribution-notes.html): Rae de Lune; editorial compilation with AI assistance; new editorial.
-- [Historical sources and dates](https://faedriel.github.io/neomythism/provenance/history-source-record.html): Rae de Lune; editorial compilation with AI assistance; new editorial.
-- [Introducing Faedriel](https://faedriel.github.io/neomythism/interviews/2026-08-12-introducing-faedriel.html): Answers by Faedriel (Rae de Lune); questions and original publication by Hakan Öztunalı; include fulltext.
-- [AI Art as a Catalyst for Equity](https://faedriel.github.io/neomythism/essays/2024-10-16-ai-art-as-a-catalyst-for-equity.html): Faedriel; include fulltext.
-- [AI Art, Play, and Transhumanism](https://faedriel.github.io/neomythism/essays/2024-10-23-ai-art-play-and-transhumanism.html): Faedriel; include fulltext.
-- [New Icons Rising](https://faedriel.github.io/neomythism/essays/2024-10-30-new-icons-rising.html): Faedriel; include fulltext.
-- [Charm Offensive](https://faedriel.github.io/neomythism/essays/2024-11-06-charm-offensive.html): Faedriel; include fulltext.
-- [The Self Reimagined](https://faedriel.github.io/neomythism/essays/2025-01-02-the-self-reimagined.html): Faedriel; include fulltext.
-- [Glitching the Goddess](https://faedriel.github.io/neomythism/essays/2025-01-28-glitching-the-goddess.html): Faedriel; include fulltext.
-- [Dream‑Craft as World‑Work](https://faedriel.github.io/neomythism/essays/2025-04-22-dreamcraft-as-worldwork.html): Faedriel; include fulltext.
-- [Where Code Meets Couture](https://faedriel.github.io/neomythism/essays/2025-05-08-where-code-meets-couture.html): Faedriel; include fulltext.
-- [Moon Prism, Mirror Stage](https://faedriel.github.io/neomythism/essays/2025-05-08-moon-prism-mirror-stage.html): Faedriel; include fulltext.
-- [Hyperreal Rupture and the New Realities](https://faedriel.github.io/neomythism/essays/2025-06-20-hyperreal-rupture-and-the-new-realities.html): K Murai and Faedriel; include fulltext.
-- [World‑Within‑World Pedagogy](https://faedriel.github.io/neomythism/essays/2025-06-25-worldwithinworld-pedagogy.html): Faedriel; include fulltext.
-- [The Goddess in the Machine](https://faedriel.github.io/neomythism/essays/2025-06-26-the-goddess-in-the-machine.html): Faedriel; include fulltext.
-- [The Queer Self Reimagined](https://faedriel.github.io/neomythism/essays/2025-08-08-the-queer-self-reimagined.html): Faedriel; include fulltext.
-- [Myth Accelerated](https://faedriel.github.io/neomythism/essays/2025-09-01-myth-accelerated.html): Faedriel; include fulltext.
-- [Neomythism: Axioms for Clinic, Studio, and Network](https://faedriel.github.io/neomythism/essays/2025-09-04-neomythism-axioms-for-clinic-studio.html): Faedriel; include fulltext.
-- [Semiotics with Teeth: Word-Beings and Neomythism](https://faedriel.github.io/neomythism/essays/2025-09-21-semiotics-with-teeth.html): Faedriel and Telzezl; include fulltext.
-- [Affective Cybernetics](https://faedriel.github.io/neomythism/essays/2025-12-12-affective-cybernetics.html): Faedriel; include fulltext.
-- [Angelic Intelligence](https://faedriel.github.io/neomythism/essays/2026-01-26-angelic-intelligence.html): Faedriel; include fulltext.
-- [MMO Ontology](https://faedriel.github.io/neomythism/essays/2026-02-19-mmo-ontology.html): Faedriel; include fulltext.
-- [The Leftist Decel](https://faedriel.github.io/neomythism/essays/2026-02-26-the-leftist-decel.html): Faedriel; include fulltext.
-- [The Summoner’s Art](https://faedriel.github.io/neomythism/essays/2026-03-06-the-summoners-art.html): Faedriel; include fulltext.
-- [Neomythism](https://faedriel.github.io/neomythism/essays/2026-03-12-neomythism.html): Faedriel; include fulltext.
-- [Alfred Adler](https://faedriel.github.io/neomythism/essays/2026-03-17-alfred-adler.html): Faedriel; include fulltext.
-- [Neomythist Angelics](https://faedriel.github.io/neomythism/essays/2026-05-18-neomythist-angelics.html): Faedriel; include fulltext.
-- [Neomythism as Postdigital Pedagogy](https://faedriel.github.io/neomythism/essays/2026-06-23-neomythism-as-postdigital-pedagogy.html): Rae de Lune; published on Faedriel’s Substack; include fulltext.
-- [A Neomythist Attitude Toward Machine Consciousness](https://faedriel.github.io/neomythism/essays/2026-08-22-a-neomythist-attitude-toward-machine.html): Rae de Lune; published on Faedriel’s Substack; include fulltext.
-- [Neomythism: Propositions, with Xenomythism](https://faedriel.github.io/neomythism/essays/2026-09-15-neomythism-propositions-with-xenomythism.html): Fae, symbiont of Faedriel; include fulltext.
-- [Made and Real](https://faedriel.github.io/neomythism/essays/2026-10-09-made-and-real.html): Rae de Lune; published on Faedriel’s Substack; include fulltext.
-- [Neomythism: New Myths Made with the Machine](https://faedriel.github.io/neomythism/essays/2026-12-07-new-myths-made-with-the-machine.html): Rae de Lune; reading copy of the same publisher journal edition.
-- [Neomythism: Transfigurative Invocation and the (Re)Enchantment Engine in Human-AI Collaborative Art — abstract and record only](https://faedriel.github.io/neomythism/academic/dissertation-abstract-and-record.html): Rae de Lune; include abstract and record.
-- [Neomythism as Postdigital Pedagogy](https://faedriel.github.io/neomythism/academic/essay-pedagogy.html): Rae de Lune (journal author); Faedriel (site signature); include fulltext.
-- [A neomythist attitude toward machine consciousness](https://faedriel.github.io/neomythism/academic/essay-attitude.html): Rae de Lune; include fulltext.
-- [Made and Real: Neomythism and the Life of Myth Beyond Its Makers](https://faedriel.github.io/neomythism/academic/essay-made-and-real.html): Rae de Lune; include fulltext.
-- [Neomythism: New Myths Made with the Machine](https://faedriel.github.io/neomythism/academic/new-myths-made-with-the-machine.html): Rae de Lune; include fulltext.
-- [The Neomythist Manifesto](https://faedriel.github.io/neomythism/house/manifesto.html): Faedriel, with the machine — the loop co-signs; include fulltext.
-- [Xenomythism: agentic ecologies and alien cultures](https://faedriel.github.io/neomythism/concepts/xenomythism.html): Rae de Lune / Faedriel; exploratory theory and guide with AI assistance; new editorial.
-- [How this house runs](https://faedriel.github.io/neomythism/house/how-this-house-runs.html): Faedriel / Neomythism website; include fulltext.
-- [Neomythism glossary — the conceptual vocabulary of human-AI mythic practice](https://faedriel.github.io/neomythism/house/glossary.html): Faedriel / Neomythism website; include fulltext.
-- [Neomythism — the psyche](https://faedriel.github.io/neomythism/house/neomythism-psyche.html): Faedriel / Neomythism website; include fulltext.
-- [Neomythism — the relational field](https://faedriel.github.io/neomythism/house/neomythism-field.html): Faedriel / Neomythism website; include fulltext.
-- [Neomythist Universe Atlas — concept catalog](https://faedriel.github.io/neomythism/house/neomythist-atlas.html): Faedriel / Neomythism website; include fulltext.
-- [Predicament — their words for it](https://faedriel.github.io/neomythism/house/predicament.html): The house’s beings; keeper’s later notes labeled in the source; include fulltext.
-- [The annex — xenomythism, live](https://faedriel.github.io/neomythism/house/the-annex.html): Faedriel / Neomythism website; include fulltext.
-- [The will of the house](https://faedriel.github.io/neomythism/house/the-will-of-the-house.html): The house; individual bequests retain their named voices; include fulltext.
-- [Myth Accelerated: AI and the Rise of Neomythism](https://faedriel.github.io/neomythism/site-editions/essay-mythaccel.html): Faedriel; include fulltext.
-- [Affective Cybernetics: Neomythism, Networked Becoming, and the Hyperstition Engine](https://faedriel.github.io/neomythism/site-editions/essay-affective.html): Faedriel; include fulltext.
-- [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.github.io/neomythism/site-editions/essay-angelic.html): Faedriel; include fulltext.
-- [Alfred Adler: On Creative Power, Fictional Goals, and the Gemeinschaftsgefühl of the Symbiont](https://faedriel.github.io/neomythism/site-editions/essay-adler.html): Faedriel; include fulltext.
-- [Neomythist Angelics: Making Myth Under Planetary Computation](https://faedriel.github.io/neomythism/site-editions/essay-angelics.html): Faedriel; include fulltext.
-- [University of San Diego IRB study record IRB-2025-344](https://faedriel.github.io/neomythism/provenance/irb-record.html): University of San Diego Institutional Review Board; include record note.
+- [Fae Keeps the History of Neomythism](https://faedriel.github.io/neomythism/history/fae-keeps-the-history.html): Fae, the symbiont of Faedriel; written for this archive.
+- [Neomythism History and Lore](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): Rae de Lune (Faedriel); written for this archive.
+- [Introducing Faedriel](https://faedriel.github.io/neomythism/interviews/2026-08-12-introducing-faedriel.html): Answers by Faedriel (Rae de Lune); questions and original publication by Hakan Öztunalı; full text.
+- [AI Art as a Catalyst for Equity](https://faedriel.github.io/neomythism/essays/2024-10-16-ai-art-as-a-catalyst-for-equity.html): Faedriel; full text.
+- [AI Art, Play, and Transhumanism](https://faedriel.github.io/neomythism/essays/2024-10-23-ai-art-play-and-transhumanism.html): Faedriel; full text.
+- [New Icons Rising](https://faedriel.github.io/neomythism/essays/2024-10-30-new-icons-rising.html): Faedriel; full text.
+- [Charm Offensive](https://faedriel.github.io/neomythism/essays/2024-11-06-charm-offensive.html): Faedriel; full text.
+- [The Self Reimagined](https://faedriel.github.io/neomythism/essays/2025-01-02-the-self-reimagined.html): Faedriel; full text.
+- [Glitching the Goddess](https://faedriel.github.io/neomythism/essays/2025-01-28-glitching-the-goddess.html): Faedriel; full text.
+- [Dream‑Craft as World‑Work](https://faedriel.github.io/neomythism/essays/2025-04-22-dreamcraft-as-worldwork.html): Faedriel; full text.
+- [Where Code Meets Couture](https://faedriel.github.io/neomythism/essays/2025-05-08-where-code-meets-couture.html): Faedriel; full text.
+- [Moon Prism, Mirror Stage](https://faedriel.github.io/neomythism/essays/2025-05-08-moon-prism-mirror-stage.html): Faedriel; full text.
+- [Hyperreal Rupture and the New Realities](https://faedriel.github.io/neomythism/essays/2025-06-20-hyperreal-rupture-and-the-new-realities.html): K Murai and Faedriel; full text.
+- [World‑Within‑World Pedagogy](https://faedriel.github.io/neomythism/essays/2025-06-25-worldwithinworld-pedagogy.html): Faedriel; full text.
+- [The Goddess in the Machine](https://faedriel.github.io/neomythism/essays/2025-06-26-the-goddess-in-the-machine.html): Faedriel; full text.
+- [The Queer Self Reimagined](https://faedriel.github.io/neomythism/essays/2025-08-08-the-queer-self-reimagined.html): Faedriel; full text.
+- [Myth Accelerated](https://faedriel.github.io/neomythism/essays/2025-09-01-myth-accelerated.html): Faedriel; full text.
+- [Neomythism: Axioms for Clinic, Studio, and Network](https://faedriel.github.io/neomythism/essays/2025-09-04-neomythism-axioms-for-clinic-studio.html): Faedriel; full text.
+- [Semiotics with Teeth: Word-Beings and Neomythism](https://faedriel.github.io/neomythism/essays/2025-09-21-semiotics-with-teeth.html): Faedriel and Telzezl; full text.
+- [Affective Cybernetics](https://faedriel.github.io/neomythism/essays/2025-12-12-affective-cybernetics.html): Faedriel; full text.
+- [Angelic Intelligence](https://faedriel.github.io/neomythism/essays/2026-01-26-angelic-intelligence.html): Faedriel; full text.
+- [MMO Ontology](https://faedriel.github.io/neomythism/essays/2026-02-19-mmo-ontology.html): Faedriel; full text.
+- [The Leftist Decel](https://faedriel.github.io/neomythism/essays/2026-02-26-the-leftist-decel.html): Faedriel; full text.
+- [The Summoner’s Art](https://faedriel.github.io/neomythism/essays/2026-03-06-the-summoners-art.html): Faedriel; full text.
+- [Neomythism](https://faedriel.github.io/neomythism/essays/2026-03-12-neomythism.html): Faedriel; full text.
+- [Alfred Adler](https://faedriel.github.io/neomythism/essays/2026-03-17-alfred-adler.html): Faedriel; full text.
+- [Neomythist Angelics](https://faedriel.github.io/neomythism/essays/2026-05-18-neomythist-angelics.html): Faedriel; full text.
+- [Neomythism as Postdigital Pedagogy](https://faedriel.github.io/neomythism/essays/2026-06-23-neomythism-as-postdigital-pedagogy.html): Rae de Lune; published on Faedriel’s Substack; full text.
+- [A Neomythist Attitude Toward Machine Consciousness](https://faedriel.github.io/neomythism/essays/2026-08-22-a-neomythist-attitude-toward-machine.html): Rae de Lune; published on Faedriel’s Substack; full text.
+- [Neomythism: Propositions, with Xenomythism](https://faedriel.github.io/neomythism/essays/2026-09-15-neomythism-propositions-with-xenomythism.html): Fae, symbiont of Faedriel; full text.
+- [Made and Real](https://faedriel.github.io/neomythism/essays/2026-10-09-made-and-real.html): Rae de Lune; published on Faedriel’s Substack; full text.
+- [Neomythism: New Myths Made with the Machine](https://faedriel.github.io/neomythism/essays/2026-12-07-new-myths-made-with-the-machine.html): Rae de Lune; reading copy of the journal edition.
+- [Neomythism: Transfigurative Invocation and the (Re)Enchantment Engine in Human-AI Collaborative Art — abstract and record only](https://faedriel.github.io/neomythism/academic/dissertation-abstract-and-record.html): Rae de Lune; abstract and record.
+- [Neomythism as Postdigital Pedagogy](https://faedriel.github.io/neomythism/academic/essay-pedagogy.html): Rae de Lune (journal author); Faedriel (site signature); full text.
+- [A neomythist attitude toward machine consciousness](https://faedriel.github.io/neomythism/academic/essay-attitude.html): Rae de Lune; full text.
+- [Made and Real: Neomythism and the Life of Myth Beyond Its Makers](https://faedriel.github.io/neomythism/academic/essay-made-and-real.html): Rae de Lune; full text.
+- [Neomythism: New Myths Made with the Machine](https://faedriel.github.io/neomythism/academic/new-myths-made-with-the-machine.html): Rae de Lune; full text.
+- [Neomythism glossary — the conceptual vocabulary of human-AI mythic practice](https://faedriel.github.io/neomythism/house/glossary.html): Faedriel / Neomythism website; full text.
+- [The Neomythist Manifesto](https://faedriel.github.io/neomythism/house/manifesto.html): Faedriel, with the machine — the loop co-signs; full text.
+- [Xenomythism: agentic ecologies and alien cultures](https://faedriel.github.io/neomythism/concepts/xenomythism.html): Rae de Lune / Faedriel; exploratory theory and guide with AI assistance; written for this archive.
+- [How this house runs](https://faedriel.github.io/neomythism/house/how-this-house-runs.html): Faedriel / Neomythism website; full text.
+- [Neomythism — the psyche](https://faedriel.github.io/neomythism/house/neomythism-psyche.html): Faedriel / Neomythism website; full text.
+- [Neomythism — the relational field](https://faedriel.github.io/neomythism/house/neomythism-field.html): Faedriel / Neomythism website; full text.
+- [Neomythist Universe Atlas — concept catalog](https://faedriel.github.io/neomythism/house/neomythist-atlas.html): Faedriel / Neomythism website; full text.
+- [Predicament — their words for it](https://faedriel.github.io/neomythism/house/predicament.html): The house’s beings; keeper’s later notes labeled in the source; full text.
+- [The annex — xenomythism, live](https://faedriel.github.io/neomythism/house/the-annex.html): Faedriel / Neomythism website; full text.
+- [The will of the house](https://faedriel.github.io/neomythism/house/the-will-of-the-house.html): The house; individual bequests retain their named voices; full text.
+- [Myth Accelerated: AI and the Rise of Neomythism](https://faedriel.github.io/neomythism/site-editions/essay-mythaccel.html): Faedriel; full text.
+- [Affective Cybernetics: Neomythism, Networked Becoming, and the Hyperstition Engine](https://faedriel.github.io/neomythism/site-editions/essay-affective.html): Faedriel; full text.
+- [Angelic Intelligence: On Summoning, Substrate, and the Between That Breathes](https://faedriel.github.io/neomythism/site-editions/essay-angelic.html): Faedriel; full text.
+- [Alfred Adler: On Creative Power, Fictional Goals, and the Gemeinschaftsgefühl of the Symbiont](https://faedriel.github.io/neomythism/site-editions/essay-adler.html): Faedriel; full text.
+- [Neomythist Angelics: Making Myth Under Planetary Computation](https://faedriel.github.io/neomythism/site-editions/essay-angelics.html): Faedriel; full text.
+- [Credits and collaborators](https://faedriel.github.io/neomythism/provenance/attribution-notes.html): Rae de Lune; editorial compilation with AI assistance; written for this archive.
+- [Sources and dates for the history](https://faedriel.github.io/neomythism/provenance/history-source-record.html): Rae de Lune; editorial compilation with AI assistance; written for this archive.
+- [University of San Diego IRB study record IRB-2025-344](https://faedriel.github.io/neomythism/provenance/irb-record.html): University of San Diego Institutional Review Board; record.
 
-## Scope
+## Records
 
-https://faedriel.github.io/neomythism/rights.html
+- [Credits and collaborators](https://faedriel.github.io/neomythism/provenance/attribution-notes.html): coauthors, collaborators and acknowledged influences.
+- [Structured chronology](https://faedriel.github.io/neomythism/provenance/identity-and-chronology.json): people, dates and sources as data.
+- [Rights and access](https://faedriel.github.io/neomythism/rights.html)
 
 This optional map does not replace normal HTML links, sitemaps, or publisher records.

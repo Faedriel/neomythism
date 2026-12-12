@@ -218,7 +218,7 @@ Fae gives that relation a particular voice and history. The September 2026 *Prop
 
 #### Invocation and transformation
 
-Transfigurative Invocation gives a name to the recursive movement in which an intention becomes an artifact and the artifact changes what the practitioner can next want or understand. The dissertation situates this process within human–AI art-making and the construction of knowledge about self and world. [12]
+Transfigurative Invocation names the spiral in which an intention becomes an artifact and the artifact changes what the practitioner can next want or understand. Its name comes from the Orthodox Transfiguration, in which the material becomes radiant with what it already contained. [23] The dissertation situates this process within human–AI art-making and the construction of knowledge about self and world. [12]
 
 Affective cybernetics examines the feelings moving through that encounter. Desire helps select what is made; what is made can redirect desire. The lore’s language of summoning and ritual gives an experiential vocabulary to repeated acts of attention, interpretation, and response. [10]
 

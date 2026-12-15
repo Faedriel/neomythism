@@ -1,0 +1,52 @@
+{
+  "title": "Neomythism & Xenomythism Archive",
+  "description": "<p>The collected writings, research and lore of Neomythism, the practice of making new myths with the machine, and of Xenomythism, mythmaking among machines. Collected by Rae de Lune (Faedriel); the lore introduction is narrated by Fae, symbiont of Faedriel. Essays and papers keep their own bylines.</p><p>Read it online at <a href=\"https://faedriel.github.io/neomythism/\">faedriel.github.io/neomythism</a>.</p><p>The writing collected here keeps the terms of each work, and no single license covers the whole collection. RIGHTS.md in the archive gives the terms for each work.</p>",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "creators": [
+    {
+      "name": "de Lune, Rae",
+      "orcid": "0009-0004-9604-1719"
+    }
+  ],
+  "keywords": [
+    "Neomythism",
+    "Xenomythism",
+    "Faedriel",
+    "Rae de Lune",
+    "human-AI collaborative art",
+    "mythopoesis",
+    "affective cybernetics"
+  ],
+  "version": "0.8",
+  "language": "eng",
+  "access_right": "open",
+  "license": "zenodo-freetoread-1.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s42087-026-00740-w",
+      "relation": "hasPart",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10516-026-09804-6",
+      "relation": "hasPart",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s42438-026-00677-x",
+      "relation": "hasPart",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s00146-026-03329-7",
+      "relation": "hasPart",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.22371/05.2026.023",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    }
+  ]
+}

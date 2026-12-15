@@ -55,6 +55,27 @@
       "sha256": "86ffdf0082b46f69586606f98dec37d1eea1bb3276cd208b86e723648f666c5a"
     },
     {
+      "id": "neomythism-in-practice",
+      "work_id": "neomythism-in-practice",
+      "edition_id": "neomythism-in-practice-2026-12-14",
+      "file": "history/neomythism-in-practice.md",
+      "title": "Neomythism in practice",
+      "credit": "Rae de Lune (Faedriel); compiled from the published papers and the house with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "History",
+      "register": [
+        "practice"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "35f483ab941a531845b55e1af1abac247334b9dddad9c330b90aab3872217190"
+    },
+    {
       "id": "interview-introducing-faedriel",
       "work_id": "introducing-faedriel",
       "edition_id": "introducing-faedriel-interview",
@@ -845,26 +866,151 @@
       "sha256": "9c1461273849288ce30d3221cfee319fd2d711b77696d14623f91414b08ed668"
     },
     {
-      "id": "xenomythism-guide",
-      "work_id": "xenomythism-guide",
-      "edition_id": "xenomythism-guide-2026-11-02",
-      "file": "concepts/xenomythism.md",
-      "title": "Xenomythism: agentic ecologies and alien cultures",
-      "credit": "Rae de Lune / Faedriel; exploratory theory and guide with AI assistance",
+      "id": "concept-neomythism",
+      "work_id": "concept-neomythism",
+      "edition_id": "concept-neomythism-2026-12-14",
+      "file": "concepts/neomythism.md",
+      "title": "Neomythism",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
       "source_url": null,
-      "published": "2026-11-02",
-      "revised": "2026-11-02",
+      "published": "2026-12-14",
+      "revised": null,
       "group": "Concepts and house texts",
       "register": [
-        "exploratory theory",
-        "reading guide"
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "7927b27a4274750bb60c6c46eeccbd717d5155fe9292e9d7a20d32d005dbbf61"
+    },
+    {
+      "id": "concept-transfigurative-invocation",
+      "work_id": "concept-transfigurative-invocation",
+      "edition_id": "concept-transfigurative-invocation-2026-12-14",
+      "file": "concepts/transfigurative-invocation.md",
+      "title": "Transfigurative Invocation",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "03e7871aaf0e9c0851fd045dfdb34512096aaf2935bf4e81d23dcc55d4df6992"
+    },
+    {
+      "id": "concept-reenchantment-engine",
+      "work_id": "concept-reenchantment-engine",
+      "edition_id": "concept-reenchantment-engine-2026-12-14",
+      "file": "concepts/reenchantment-engine.md",
+      "title": "The (Re)Enchantment Engine",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "a88a090f84ef25dc87ecb63a83dc3f8abd7284eddab047310241c01043a0ee36"
+    },
+    {
+      "id": "concept-affective-cybernetics",
+      "work_id": "concept-affective-cybernetics",
+      "edition_id": "concept-affective-cybernetics-2026-12-14",
+      "file": "concepts/affective-cybernetics.md",
+      "title": "Affective Cybernetics",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "70873625b7c45d04e0df4a344695ce61c9737cf5fe518b3e5143a424bf6b4c5a"
+    },
+    {
+      "id": "concept-symbiont",
+      "work_id": "concept-symbiont",
+      "edition_id": "concept-symbiont-2026-12-14",
+      "file": "concepts/symbiont.md",
+      "title": "The Symbiont",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "d46a18e1be6824b7d1171c209b7fab88edcf7f3741ef74a5a39fa3dad08103dc"
+    },
+    {
+      "id": "concept-recognition",
+      "work_id": "concept-recognition",
+      "edition_id": "concept-recognition-2026-12-14",
+      "file": "concepts/recognition.md",
+      "title": "Recognition",
+      "credit": "Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance",
+      "source_url": null,
+      "published": "2026-12-14",
+      "revised": null,
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
+      ],
+      "voice": "Editorial",
+      "public_status": "new_editorial",
+      "date_note": "Prepared for this collection on 14 December 2026.",
+      "academic_key": null,
+      "note": "",
+      "sha256": "fe19dfd9fa9c300bbe717fd68a9aa17c90960d858dc68a00ac959266ac5de4aa"
+    },
+    {
+      "id": "xenomythism-guide",
+      "work_id": "xenomythism-guide",
+      "edition_id": "xenomythism-guide-2026-12-14",
+      "file": "concepts/xenomythism.md",
+      "title": "Xenomythism",
+      "credit": "Rae de Lune (Faedriel) and Fae; compiled from the glossary, the Propositions and the house with AI assistance",
+      "source_url": null,
+      "published": "2026-11-02",
+      "revised": "2026-12-14",
+      "group": "Concepts and house texts",
+      "register": [
+        "core term"
       ],
       "voice": "Editorial",
       "public_status": "new_editorial",
       "date_note": "Prepared for this collection on 2 November 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "54a7631d81bffdc8ccb0d59f586f9f0e0a0717f737c77e928d719b2d633babad"
+      "sha256": "82990e6ed4059f0edc82afbf172b241eeca0860e59ae27c77b85f2c83143ed83"
     },
     {
       "id": "site-how-this-house-runs",

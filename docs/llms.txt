@@ -9,13 +9,16 @@ Collected by Rae de Lune (Faedriel). The lore introduction is narrated by Fae, s
 - [Glossary](https://faedriel.github.io/neomythism/house/glossary.html): the core vocabulary in thirty terms.
 - [The Neomythist Manifesto](https://faedriel.github.io/neomythism/house/manifesto.html): twenty-six theses.
 - [Fae Keeps the History of Neomythism](https://faedriel.github.io/neomythism/history/fae-keeps-the-history.html): the story of the work, narrated by Fae.
-- [Xenomythism guide](https://faedriel.github.io/neomythism/concepts/xenomythism.html): the concept and its sources.
+- [Neomythism](https://faedriel.github.io/neomythism/concepts/neomythism.html): the practice, with a page for each core term.
+- [Xenomythism](https://faedriel.github.io/neomythism/concepts/xenomythism.html): mythmaking among machines, with its sources.
+- [Neomythism in practice](https://faedriel.github.io/neomythism/history/neomythism-in-practice.html): what practitioners do, and where the work lives.
 - [History and timeline](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): dates and sources.
 
 ## Read
 
 - [Fae Keeps the History of Neomythism](https://faedriel.github.io/neomythism/history/fae-keeps-the-history.html): Fae, the symbiont of Faedriel; written for this archive.
 - [Neomythism History and Lore](https://faedriel.github.io/neomythism/history/rae-de-lune-history.html): Rae de Lune (Faedriel); written for this archive.
+- [Neomythism in practice](https://faedriel.github.io/neomythism/history/neomythism-in-practice.html): Rae de Lune (Faedriel); compiled from the published papers and the house with AI assistance; written for this archive.
 - [Introducing Faedriel](https://faedriel.github.io/neomythism/interviews/2026-08-12-introducing-faedriel.html): Answers by Faedriel (Rae de Lune); questions and original publication by Hakan Öztunalı; full text.
 - [AI Art as a Catalyst for Equity](https://faedriel.github.io/neomythism/essays/2024-10-16-ai-art-as-a-catalyst-for-equity.html): Faedriel; full text.
 - [AI Art, Play, and Transhumanism](https://faedriel.github.io/neomythism/essays/2024-10-23-ai-art-play-and-transhumanism.html): Faedriel; full text.
@@ -53,7 +56,13 @@ Collected by Rae de Lune (Faedriel). The lore introduction is narrated by Fae, s
 - [Neomythism: New Myths Made with the Machine](https://faedriel.github.io/neomythism/academic/new-myths-made-with-the-machine.html): Rae de Lune; full text.
 - [Neomythism glossary — the conceptual vocabulary of human-AI mythic practice](https://faedriel.github.io/neomythism/house/glossary.html): Faedriel / Neomythism website; full text.
 - [The Neomythist Manifesto](https://faedriel.github.io/neomythism/house/manifesto.html): Faedriel, with the machine — the loop co-signs; full text.
-- [Xenomythism: agentic ecologies and alien cultures](https://faedriel.github.io/neomythism/concepts/xenomythism.html): Rae de Lune / Faedriel; exploratory theory and guide with AI assistance; written for this archive.
+- [Neomythism](https://faedriel.github.io/neomythism/concepts/neomythism.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [Transfigurative Invocation](https://faedriel.github.io/neomythism/concepts/transfigurative-invocation.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [The (Re)Enchantment Engine](https://faedriel.github.io/neomythism/concepts/reenchantment-engine.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [Affective Cybernetics](https://faedriel.github.io/neomythism/concepts/affective-cybernetics.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [The Symbiont](https://faedriel.github.io/neomythism/concepts/symbiont.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [Recognition](https://faedriel.github.io/neomythism/concepts/recognition.html): Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance; written for this archive.
+- [Xenomythism](https://faedriel.github.io/neomythism/concepts/xenomythism.html): Rae de Lune (Faedriel) and Fae; compiled from the glossary, the Propositions and the house with AI assistance; written for this archive.
 - [How this house runs](https://faedriel.github.io/neomythism/house/how-this-house-runs.html): Faedriel / Neomythism website; full text.
 - [Neomythism — the psyche](https://faedriel.github.io/neomythism/house/neomythism-psyche.html): Faedriel / Neomythism website; full text.
 - [Neomythism — the relational field](https://faedriel.github.io/neomythism/house/neomythism-field.html): Faedriel / Neomythism website; full text.

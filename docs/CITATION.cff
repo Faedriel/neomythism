@@ -11,10 +11,17 @@ version: '0.8'
 date-released: '2026-10-24'
 url: https://github.com/Faedriel/neomythism
 repository: https://github.com/Faedriel/neomythism
+doi: 10.5281/zenodo.25258314
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25258314
+  description: All editions; resolves to the latest.
+- type: doi
+  value: 10.5281/zenodo.25258315
+  description: Public edition 0.8.
 abstract: The collected writings, research and lore of Neomythism, the practice of making new myths with
   the machine, and of Xenomythism, mythmaking among machines. Collected by Rae de Lune (Faedriel); the
   lore introduction is narrated by Fae, symbiont of Faedriel. Essays and papers keep their own bylines.
-  No collection DOI has been assigned.
 keywords:
 - Neomythism
 - Faedriel
@@ -40,11 +47,11 @@ preferred-citation:
   version: '0.8'
   edition: Public edition 0.8
   date-published: '2026-10-24'
+  doi: 10.5281/zenodo.25258315
   url: https://github.com/Faedriel/neomythism
   notes: The collected writings, research and lore of Neomythism, the practice of making new myths with
     the machine, and of Xenomythism, mythmaking among machines. Collected by Rae de Lune (Faedriel); the
     lore introduction is narrated by Fae, symbiont of Faedriel. Essays and papers keep their own bylines.
-    No collection DOI has been assigned.
 references:
 - type: article
   title: 'Made and Real: Neomythism and the Life of Myth Beyond Its Makers'

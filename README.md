@@ -36,4 +36,4 @@ Neomythism belongs to nobody and everybody.
 
 ## Citing and reuse
 
-Cite essays and papers under their own bylines, with DOIs where they have them. The [bibliography](BIBLIOGRAPHY.md), [BibTeX](bibliography.bib) and [CSL JSON](bibliography.csl.json) list them, and [CITATION.cff](CITATION.cff) covers the collection as a whole; see [how to cite](CITING.md). Each work keeps its own terms and no single license covers the collection, so check [rights](RIGHTS.md) before reusing anything. Corrections are welcome through [contributing](CONTRIBUTING.md).
+Cite essays and papers under their own bylines, with DOIs where they have them. The [bibliography](BIBLIOGRAPHY.md), [BibTeX](bibliography.bib) and [CSL JSON](bibliography.csl.json) list them, and [CITATION.cff](CITATION.cff) covers the collection as a whole; see [how to cite](CITING.md). The archive's DOI is [10.5281/zenodo.25258314](https://doi.org/10.5281/zenodo.25258314). Each work keeps its own terms and no single license covers the collection, so check [rights](RIGHTS.md) before reusing anything. Corrections are welcome through [contributing](CONTRIBUTING.md).

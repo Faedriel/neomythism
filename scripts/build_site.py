@@ -241,7 +241,7 @@ def shell(title,body,current,description,record=None,extra_head=''):
             schema['mainEntity']['description']='Clinical psychologist and researcher who makes art as Faedriel; founder of Neomythism and Xenomythism.'
     if current=='index.html':
         schema['@type']='CollectionPage'
-        schema['mainEntity']={'@type':'CreativeWork','@id':BASE+'#collection','name':TITLE,'url':BASE,'description':EDITION_NOTE,'editor':author_schema('Rae de Lune')[0],'publisher':author_schema('Rae de Lune')[0],'version':VERSION,'datePublished':CONFIG['release_date']}
+        schema['mainEntity']={'@type':'CreativeWork','@id':BASE+'#collection','name':TITLE,'url':BASE,'description':EDITION_NOTE,'editor':author_schema('Rae de Lune')[0],'publisher':author_schema('Rae de Lune')[0],'version':VERSION,'datePublished':CONFIG['release_date'],'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':CONFIG['doi']},'sameAs':'https://doi.org/'+CONFIG['doi']}
         schema['about']=[{'@type':'CreativeWork','name':'Neomythism','creator':author_schema('Rae de Lune')[0],'url':BASE+NEO_PAGE+'.html','description':NEO_DEFINITION},{'@type':'CreativeWork','name':'Xenomythism','creator':author_schema('Rae de Lune')[0],'url':BASE+XENO_GUIDE,'description':'Mythmaking among machines, with humans no longer the necessary participants or audience: myth without us.'}]
     nav=''.join(f'<a href="{E(rel(p,current))}">{label}</a>' for p,label in [('index.html','Library'),('concepts.html','Concepts'),('research.html','Research'),('history/rae-de-lune-history.html','History'),('reader.html','Complete volume'),('bibliography.html','Bibliography')])
     data=json.dumps(schema,ensure_ascii=False).replace('</','<\\/')
@@ -411,7 +411,7 @@ Neomythism belongs to nobody and everybody.
 
 ## Citing and reuse
 
-Cite essays and papers under their own bylines, with DOIs where they have them. The [bibliography](BIBLIOGRAPHY.md), [BibTeX](bibliography.bib) and [CSL JSON](bibliography.csl.json) list them, and [CITATION.cff](CITATION.cff) covers the collection as a whole; see [how to cite](CITING.md). Each work keeps its own terms and no single license covers the collection, so check [rights](RIGHTS.md) before reusing anything. Corrections are welcome through [contributing](CONTRIBUTING.md).
+Cite essays and papers under their own bylines, with DOIs where they have them. The [bibliography](BIBLIOGRAPHY.md), [BibTeX](bibliography.bib) and [CSL JSON](bibliography.csl.json) list them, and [CITATION.cff](CITATION.cff) covers the collection as a whole; see [how to cite](CITING.md). The archive's DOI is [{CONFIG['doi']}](https://doi.org/{CONFIG['doi']}). Each work keeps its own terms and no single license covers the collection, so check [rights](RIGHTS.md) before reusing anything. Corrections are welcome through [contributing](CONTRIBUTING.md).
 '''
 write('README.md',readme)
 

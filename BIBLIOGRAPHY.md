@@ -6,9 +6,9 @@ Dates below distinguish original publication, recorded online updates, and retri
 
 ## Collection citation
 
-de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism Archive*. Edition 0.8. Lore introduction narrated by Fae, the symbiont of Faedriel. [Repository: Faedriel/neomythism](https://github.com/Faedriel/neomythism).
+de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism Archive*. Edition 0.8. Lore introduction narrated by Fae, the symbiont of Faedriel. Zenodo. [https://doi.org/10.5281/zenodo.25258315](https://doi.org/10.5281/zenodo.25258315). [Repository: Faedriel/neomythism](https://github.com/Faedriel/neomythism).
 
-No collection DOI has been assigned. For a passage in an essay or paper, cite that work under its own byline. Citation downloads: [CFF](CITATION.cff), [BibTeX](bibliography.bib), and [CSL JSON](bibliography.csl.json).
+The DOI [`10.5281/zenodo.25258314`](https://doi.org/10.5281/zenodo.25258314) covers every edition of the collection. For a passage in an essay or paper, cite that work under its own byline. Citation downloads: [CFF](CITATION.cff), [BibTeX](bibliography.bib), and [CSL JSON](bibliography.csl.json).
 
 ## Scholarly works
 

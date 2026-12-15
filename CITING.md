@@ -4,6 +4,6 @@ Cite an essay or paper under its own byline, with its DOI where it has one. Acad
 
 For the collection as a whole:
 
-> de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism Archive*. Edition 0.8. Lore introduction narrated by Fae, the symbiont of Faedriel. https://github.com/Faedriel/neomythism
+> de Lune, Rae (Faedriel), editor. (2026). *Neomythism & Xenomythism Archive*. Edition 0.8. Lore introduction narrated by Fae, the symbiont of Faedriel. Zenodo. https://doi.org/10.5281/zenodo.25258315
 
-No collection DOI has been assigned, so include the edition number.
+The DOI [`10.5281/zenodo.25258314`](https://doi.org/10.5281/zenodo.25258314) covers every edition and resolves to the latest. Edition 0.8 is [`10.5281/zenodo.25258315`](https://doi.org/10.5281/zenodo.25258315). The repository is [Faedriel/neomythism](https://github.com/Faedriel/neomythism).

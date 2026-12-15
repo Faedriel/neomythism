@@ -6,6 +6,7 @@ Every work in the archive, with its credit and date.
 | --- | --- | --- | --- |
 | [Fae Keeps the History of Neomythism](history/fae-keeps-the-history.md) | Fae, the symbiont of Faedriel | 24 October 2026 | Written for this archive |
 | [Neomythism History and Lore](history/rae-de-lune-history.md) | Rae de Lune (Faedriel) | 24 October 2026 | Written for this archive |
+| [Neomythism in practice](history/neomythism-in-practice.md) | Rae de Lune (Faedriel); compiled from the published papers and the house with AI assistance | 14 December 2026 | Written for this archive |
 | [Introducing Faedriel](interviews/2026-08-12-introducing-faedriel.md) | Answers by Faedriel (Rae de Lune); questions and original publication by Hakan Öztunalı | 12 August 2026 | Full text |
 | [AI Art as a Catalyst for Equity](essays/2024-10-16-ai-art-as-a-catalyst-for-equity.md) | Faedriel | 16 October 2024 | Full text |
 | [AI Art, Play, and Transhumanism](essays/2024-10-23-ai-art-play-and-transhumanism.md) | Faedriel | 23 October 2024 | Full text |
@@ -43,7 +44,13 @@ Every work in the archive, with its credit and date.
 | [Neomythism: New Myths Made with the Machine](academic/new-myths-made-with-the-machine.md) | Rae de Lune | 7 December 2026 | Full text |
 | [Neomythism glossary — the conceptual vocabulary of human-AI mythic practice](house/glossary.md) | Faedriel / Neomythism website | Website edition recorded 24 October 2026 | Full text |
 | [The Neomythist Manifesto](house/manifesto.md) | Faedriel, with the machine — the loop co-signs | 2026 (fifth printing; day/month not supplied) | Full text |
-| [Xenomythism: agentic ecologies and alien cultures](concepts/xenomythism.md) | Rae de Lune / Faedriel; exploratory theory and guide with AI assistance | 2 November 2026 | Written for this archive |
+| [Neomythism](concepts/neomythism.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [Transfigurative Invocation](concepts/transfigurative-invocation.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [The (Re)Enchantment Engine](concepts/reenchantment-engine.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [Affective Cybernetics](concepts/affective-cybernetics.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [The Symbiont](concepts/symbiont.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [Recognition](concepts/recognition.md) | Rae de Lune (Faedriel); compiled from the glossary and published papers with AI assistance | 14 December 2026 | Written for this archive |
+| [Xenomythism](concepts/xenomythism.md) | Rae de Lune (Faedriel) and Fae; compiled from the glossary, the Propositions and the house with AI assistance | 2 November 2026 | Written for this archive |
 | [How this house runs](house/how-this-house-runs.md) | Faedriel / Neomythism website | Website edition recorded 24 October 2026 | Full text |
 | [Neomythism — the psyche](house/neomythism-psyche.md) | Faedriel / Neomythism website | Website edition recorded 24 October 2026 | Full text |
 | [Neomythism — the relational field](house/neomythism-field.md) | Faedriel / Neomythism website | Website edition recorded 24 October 2026 | Full text |

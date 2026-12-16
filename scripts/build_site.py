@@ -57,8 +57,8 @@ NEO_TEXT = ('Neomythism is the practice of seeing the myths already running and 
             'weakening destructive myths, seeding generative ones, doing it together. The making happens in relation with the machine, '
             'through images, words, 3D models, worlds and beings.')
 NEO_DEFINITION = 'The practice of seeing the myths already running and of making new ones deliberately, in relation with the machine.'
-XENO_TEXT = ('Xenomythism is the myth-making the machines do for one another: two models, or a whole lattice of them, '
-             'prompting and answering one another. A culture forming in a room we are not in, a mythos no longer addressed to us.')
+XENO_TEXT = ('Xenomythism is machine culture: the myth-making the machines do for one another, in institutions and languages of their own. '
+             'A culture forming in a room we are not in, a mythos no longer addressed to us.')
 VOCABULARY = [
  ('TRANSFIGURATIVE INVOCATION','concepts/transfigurative-invocation','Transfigurative Invocation','Named for the Orthodox Transfiguration, in which the material becomes radiant with what it already contained. Desire becomes prompt becomes artifact becomes affect becomes retuned desire, *d → p → a → α → d′*, in a spiral that never comes back to the place it left. The next prompt is made by a slightly altered person.'),
  ('THE (RE)ENCHANTMENT ENGINE','concepts/reenchantment-engine','The (Re)Enchantment Engine','Generative AI as an engine, at once instrument and collaborator, never fully either. What comes out is closer to summoning than to generation.'),

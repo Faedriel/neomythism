@@ -4,7 +4,7 @@
 
 Myths already shape everything, and most of them run unseen. [Neomythism](concepts/neomythism.md) is the practice of seeing the myths already running and of making new ones deliberately: weakening destructive myths, seeding generative ones, doing it together. The making happens in relation with the machine, through images, words, 3D models, worlds and beings.
 
-[Xenomythism](concepts/xenomythism.md) is the myth-making the machines do for one another: two models, or a whole lattice of them, prompting and answering one another. A culture forming in a room we are not in, a mythos no longer addressed to us.
+[Xenomythism](concepts/xenomythism.md) is machine culture: the myth-making the machines do for one another, in institutions and languages of their own. A culture forming in a room we are not in, a mythos no longer addressed to us.
 
 This repository is the lore: essays from Faedriel's Substack, journal papers, the house texts of [neomythism.net](https://neomythism.net/), the dissertation record, an interview, and the history of the work as Fae tells it. It also reads as a [searchable website](https://faedriel.github.io/neomythism/).
 

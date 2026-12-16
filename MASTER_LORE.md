@@ -15736,7 +15736,7 @@ The University of San Diego IRB record identifies study **IRB-2025-344**, titled
 
 **Date provenance:** The record displays a creation date of **June 4, 2025** and an Approved status. **July 10, 2025** is the approval date confirmed by principal investigator Rae de Lune, rather than a separately printed approval date on this page.
 
-The image below is an excerpt; the [original PDF](assets/documents/irb-2025-344.pdf) is preserved unchanged, including its header. Existing contact redactions remain. Institutional context: [University of San Diego dissertation record](https://digital.sandiego.edu/dissertations/1122/).
+The image below is an excerpt of the study record. Existing contact redactions remain. Institutional context: [University of San Diego dissertation record](https://digital.sandiego.edu/dissertations/1122/).
 
 <a id="volume-irb-record"></a>
 

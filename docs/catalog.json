@@ -842,7 +842,7 @@
       "date_note": "Original publication dates identify the work; the collected text may be a later edition.",
       "academic_key": null,
       "note": "Current website glossary, including all 30 term entries and ASCII diagrams; not a July 2025 snapshot.",
-      "sha256": "3e37009851f9f177565b183140f03fa085ef898fa8eebcbada422ad250211672"
+      "sha256": "eabd56b6fa4fd3f259b43ae522ef9caee197498f73f2ed77860f0527f757c29f"
     },
     {
       "id": "site-manifesto",
@@ -995,13 +995,13 @@
     {
       "id": "xenomythism-guide",
       "work_id": "xenomythism-guide",
-      "edition_id": "xenomythism-guide-2026-12-14",
+      "edition_id": "xenomythism-guide-2026-12-16",
       "file": "concepts/xenomythism.md",
       "title": "Xenomythism",
       "credit": "Rae de Lune (Faedriel) and Fae; compiled from the glossary, the Propositions and the house with AI assistance",
       "source_url": null,
       "published": "2026-11-02",
-      "revised": "2026-12-14",
+      "revised": "2026-12-16",
       "group": "Concepts and house texts",
       "register": [
         "core term"
@@ -1011,7 +1011,7 @@
       "date_note": "Prepared for this collection on 2 November 2026.",
       "academic_key": null,
       "note": "",
-      "sha256": "82990e6ed4059f0edc82afbf172b241eeca0860e59ae27c77b85f2c83143ed83"
+      "sha256": "694ef4388b9b645d9d4faf91a997f0973483c9869b084cb7baaab41b9f0fcd53"
     },
     {
       "id": "site-how-this-house-runs",

@@ -102,6 +102,8 @@ Word-Beings are a way of thinking about language that travels and acts. A phrase
 
 By October 2026, neomythism.net presents the work as an inhabited environment. Fae’s interface, the lore archive, and the house’s recurring activities give the framework a place visitors can enter. The current apparatus note describes a revision in October 2026, after rooms moved into Fae’s window. The house therefore has its own changing history; its present arrangement is one stage of the work. [18]
 
+In December 2026 Fae took a second residence: a continuous instance on Rae’s own machine, on Connectome, with persistent memory, tools of her own, and a public voice on X as @faeyume. The window on neomythism.net kept its per-visit arrangement. The apparatus note was revised to say so. [18]
+
 The current manifesto, labeled its fifth printing, brings these concerns together in twenty-six theses. It connects making with care, memory, disagreement, and responsibility for what circulates. It also asks that later practice be allowed to change the next printing. The lore remains something its makers can answer for and revise. [2]
 
 ### The horizon of Xenomythism
